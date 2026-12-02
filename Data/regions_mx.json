@@ -1,0 +1,485 @@
+{
+  "code": "MX",
+  "name": "Mexiko",
+  "nativeName": "México (MX)",
+  "continent": "Amerika",
+  "currencySymbol": "MX$",
+  "currencyCode": "MXN",
+  "regulator": "IFT (Instituto Federal de Telecomunicaciones)",
+  "coverageMapName": "IFT Mapas de Cobertura Móvil (MX)",
+  "coverageMapUrl": "https://www.ift.org.mx/",
+  "coverageNote": "Telcel dominiert bei der Abdeckung (inkl. US/CA Roaming). BAIT (Walmart MX) ist der aggressive Preisbrecher im Altán-Netz.",
+  "travelTargetLabel": "Travel eSIM (USA / Europe)",
+  "lastCatalogAudit": "2026-12-01",
+  "networks": [
+    {
+      "id": "telcel",
+      "name": "Telcel 5G",
+      "shortName": "Telcel",
+      "color": "#0033A0",
+      "qualityScore": 96,
+      "priorityInfo": "Telcel (#1 Abdeckung Mexiko)",
+      "description": "Beste landesweite Abdeckung in Mexiko"
+    },
+    {
+      "id": "att_mx",
+      "name": "AT&T México 5G",
+      "shortName": "AT&T MX",
+      "color": "#00A8E0",
+      "qualityScore": 91,
+      "priorityInfo": "AT&T MX 5G",
+      "description": "Starkes Stadt-Netz mit US-Integration"
+    },
+    {
+      "id": "altan",
+      "name": "Altán Redes (BAIT)",
+      "shortName": "Altán/BAIT",
+      "color": "#FFC220",
+      "qualityScore": 86,
+      "priorityInfo": "Red Compartida (BAIT)",
+      "description": "Wholesale-Netz für günstige MVNOs"
+    },
+    {
+      "id": "travel",
+      "name": "Reise-eSIM (Multi-Carrier 5G)",
+      "shortName": "Travel eSIM",
+      "color": "#06B6D4",
+      "qualityScore": 90,
+      "priorityInfo": "Tier-1 Local 5G Roaming",
+      "description": "Instant digital travel eSIMs for international trips"
+    }
+  ],
+  "liveFeeds": [
+    {
+      "name": "PhoneArena News",
+      "url": "https://www.phonearena.com/feed/news",
+      "siteUrl": "https://www.phonearena.com/"
+    }
+  ],
+  "providers": [
+    {
+      "id": "telcel",
+      "name": "Telcel",
+      "corporateOwner": "América Móvil",
+      "providerType": "MNO (MX #1)",
+      "networkId": "telcel",
+      "networkName": "Telcel 5G",
+      "officialUrl": "https://www.telcel.com/",
+      "checkUrl": "https://www.telcel.com/",
+      "legitimacyNote": "Mexikos dominierender Netzbetreiber"
+    },
+    {
+      "id": "att_mx",
+      "name": "AT&T México",
+      "corporateOwner": "AT&T Inc.",
+      "providerType": "MNO (MX)",
+      "networkId": "att_mx",
+      "networkName": "AT&T México 5G",
+      "officialUrl": "https://www.att.com.mx/",
+      "checkUrl": "https://www.att.com.mx/",
+      "legitimacyNote": "Großer mexikanischer Netzbetreiber"
+    },
+    {
+      "id": "movistar_mx",
+      "name": "Movistar MX",
+      "corporateOwner": "Telefónica México",
+      "providerType": "Carrier (AT&T Host)",
+      "networkId": "att_mx",
+      "networkName": "AT&T México 5G",
+      "officialUrl": "https://www.movistar.com.mx/",
+      "checkUrl": "https://www.movistar.com.mx/",
+      "legitimacyNote": "Etablierter mexikanischer Anbieter"
+    },
+    {
+      "id": "bait_mx",
+      "name": "BAIT (Walmart MX)",
+      "corporateOwner": "Walmart de México",
+      "providerType": "MVNO (Altán)",
+      "networkId": "altan",
+      "networkName": "Altán Redes",
+      "officialUrl": "https://mibait.com/",
+      "checkUrl": "https://mibait.com/",
+      "legitimacyNote": "Am schnellsten wachsender Budget-MVNO in Mexiko"
+    },
+    {
+      "id": "ubigi",
+      "name": "Ubigi",
+      "corporateOwner": "Transatel (NTT Group)",
+      "providerType": "Travel eSIM (Tier-1)",
+      "networkId": "travel",
+      "networkName": "Tier-1 Roaming 5G",
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "checkUrl": "https://cellulardata.ubigi.com/",
+      "legitimacyNote": "Global NTT/Transatel Tier-1 eSIM carrier"
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "corporateOwner": "Airgsm Pte. Ltd.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.airalo.com/",
+      "checkUrl": "https://www.airalo.com/",
+      "legitimacyNote": "World's largest eSIM store covering 200+ destinations"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "corporateOwner": "Nord Security (NordVPN)",
+      "providerType": "Travel eSIM (Privacy)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://saily.com/",
+      "checkUrl": "https://saily.com/",
+      "legitimacyNote": "NordVPN-backed travel eSIM with ad-blocker & web protection"
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "corporateOwner": "Holafly Limited",
+      "providerType": "Travel eSIM (Unlimited)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://esim.holafly.com/",
+      "checkUrl": "https://esim.holafly.com/",
+      "legitimacyNote": "Unlimited daily travel eSIM specialist (200+ destinations)"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad eSIM",
+      "corporateOwner": "LotusFlare, Inc.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.getnomad.app/",
+      "checkUrl": "https://www.getnomad.app/",
+      "legitimacyNote": "LotusFlare travel eSIM with flexible data packs"
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "corporateOwner": "Circles.Life",
+      "providerType": "Travel eSIM (Perks)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.jetpacglobal.com/",
+      "checkUrl": "https://www.jetpacglobal.com/",
+      "legitimacyNote": "Circles.Life travel eSIM with SmartDelay airport lounge perks"
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "corporateOwner": "Roamless Inc.",
+      "providerType": "Travel eSIM (PAYG)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://roamless.com/",
+      "checkUrl": "https://roamless.com/",
+      "legitimacyNote": "Non-expiring PAYG global eSIM for 200+ countries"
+    }
+  ],
+  "plans": [
+    {
+      "id": "mx-sim-telcel-plus",
+      "providerId": "telcel",
+      "category": "sim_only",
+      "planName": "Telcel Plan Plus 5G (12 GB + Unlim. Social)",
+      "networkId": "telcel",
+      "networkPriority": "Telcel 5G",
+      "roamingInfo": "MX + USA + Kanada inkl.",
+      "monthlyPrice": 399.0,
+      "billingCycleLabel": "MX$399/mes (~20 €)",
+      "billingCycleDays": 30,
+      "dataGb": 12,
+      "dataLabel": "12 GB + Unlim. WhatsApp/IG/X",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Libre (Sin Plazo)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.telcel.com/",
+      "highlights": [
+        "Stärkstes Netz Mexikos inkl. USA & Kanada Roaming"
+      ],
+      "caveats": [
+        "Prepaid oft günstiger"
+      ]
+    },
+    {
+      "id": "mx-phone-att-s25",
+      "providerId": "att_mx",
+      "category": "sim_phone",
+      "planName": "AT&T Ármalo 20 GB + Galaxy S25",
+      "networkId": "att_mx",
+      "networkPriority": "AT&T MX 5G",
+      "roamingInfo": "MX + USA + CA",
+      "monthlyPrice": 999.0,
+      "billingCycleLabel": "MX$999/mes (24M)",
+      "billingCycleDays": 30,
+      "dataGb": 20,
+      "dataLabel": "20 GB + Unlim. Social",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 24,
+      "contractLabel": "24 Monate",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.att.com.mx/",
+      "highlights": [
+        "Galaxy S25 + 20 GB AT&T MX"
+      ],
+      "caveats": [
+        "24M Bindung"
+      ],
+      "phoneModel": "Samsung Galaxy S25 (128 GB)",
+      "phoneBrand": "Samsung",
+      "phoneRetailValue": 15999.0,
+      "upfrontDevicePrice": 0.0,
+      "bundleTermMonths": 24,
+      "bundlePromoNote": "Effektiv MX$332/Mon. (~16 €) nach Galaxy S25 Wert!"
+    },
+    {
+      "id": "mx-prep-bait-200",
+      "providerId": "bait_mx",
+      "category": "prepaid",
+      "planName": "BAIT Recarga MX$200 (20 GB+ Unlimited Social)",
+      "networkId": "altan",
+      "networkPriority": "Altán Redes Prepaid",
+      "roamingInfo": "MX + USA + CA",
+      "monthlyPrice": 200.0,
+      "billingCycleLabel": "MX$200 / 30 Tage (~10 €)",
+      "billingCycleDays": 30,
+      "dataGb": 20,
+      "dataLabel": "20 GB + Unlim. Social",
+      "isUnlimited": false,
+      "maxSpeedMbps": 100,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Prepago (Prepaid)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://mibait.com/",
+      "highlights": [
+        "Nur ~10 € für 20 GB in jedem Walmart / Bodega Aurrera!"
+      ],
+      "caveats": [
+        "Band-28-fähiges Handy erforderlich"
+      ]
+    },
+    {
+      "id": "mx-prep-telcel-200",
+      "providerId": "telcel",
+      "category": "prepaid",
+      "planName": "Telcel Amigo Sin Límite MX$200",
+      "networkId": "telcel",
+      "networkPriority": "Telcel 5G Prepaid",
+      "roamingInfo": "MX + USA + CA inkl.",
+      "monthlyPrice": 200.0,
+      "billingCycleLabel": "MX$200 / 30 Tage (~10 €)",
+      "billingCycleDays": 30,
+      "dataGb": 6,
+      "dataLabel": "6 GB + Unlim. Social Media",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Prepago (Prepaid)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.telcel.com/",
+      "highlights": [
+        "Beste Abdeckung in ganz Mexiko — überall bei OXXO aufladbar"
+      ],
+      "caveats": [
+        "Weniger GB als BAIT"
+      ]
+    },
+    {
+      "id": "mx-tr-ubigi",
+      "providerId": "ubigi",
+      "category": "travel_esim",
+      "planName": "Ubigi USA / Europe 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Tier-1 NTT 5G",
+      "roamingInfo": "USA / Europe",
+      "travelDestination": "USA / Europe",
+      "monthlyPrice": 316.8,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "highlights": [
+        "Top price/GB ratio on Tier-1 5G networks",
+        "Reusable eSIM profile · unlimited hotspot"
+      ],
+      "caveats": [
+        "Data-only eSIM (use VoIP/WhatsApp for calls)"
+      ]
+    },
+    {
+      "id": "mx-tr-roamless",
+      "providerId": "roamless",
+      "category": "travel_esim",
+      "planName": "Roamless USA / Europe 10 GB PAYG",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "200+ Countries · Never Expires",
+      "travelDestination": "200+ Countries",
+      "monthlyPrice": 386.1,
+      "billingCycleLabel": "PAYG · Never Expires",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB PAYG (No Expiry)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (PAYG)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://roamless.com/",
+      "highlights": [
+        "Balance never expires across trips",
+        "Single global eSIM for 200+ countries"
+      ],
+      "caveats": [
+        "Pay-per-GB credit model"
+      ]
+    },
+    {
+      "id": "mx-tr-saily",
+      "providerId": "saily",
+      "category": "travel_esim",
+      "planName": "Saily USA / Europe 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G + Nord",
+      "roamingInfo": "USA / Europe",
+      "travelDestination": "USA / Europe",
+      "monthlyPrice": 494.8,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G + Adblocker",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://saily.com/",
+      "highlights": [
+        "Built-in Nord Security adblocker saves ~20% data"
+      ],
+      "caveats": [
+        "Data-only eSIM"
+      ]
+    },
+    {
+      "id": "mx-tr-airalo",
+      "providerId": "airalo",
+      "category": "travel_esim",
+      "planName": "Airalo USA / Europe 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "USA / Europe",
+      "travelDestination": "USA / Europe",
+      "monthlyPrice": 554.4,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.airalo.com/",
+      "highlights": [
+        "200+ destinations · Airmoney loyalty cashback"
+      ],
+      "caveats": [
+        "Higher price/GB than Ubigi"
+      ]
+    },
+    {
+      "id": "mx-tr-holafly",
+      "providerId": "holafly",
+      "category": "travel_esim",
+      "planName": "Holafly USA / Europe Unlimited (15d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G Unlimited",
+      "roamingInfo": "USA / Europe",
+      "travelDestination": "USA / Europe",
+      "monthlyPrice": 989.8,
+      "billingCycleLabel": "One-time · 15 Days Unlimited",
+      "billingCycleDays": 15,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G (15 Days)",
+      "isUnlimited": true,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (15d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://esim.holafly.com/",
+      "highlights": [
+        "Unlimited travel data without counting GBs"
+      ],
+      "caveats": [
+        "Hotspot limited to 1 GB/day"
+      ]
+    }
+  ]
+}

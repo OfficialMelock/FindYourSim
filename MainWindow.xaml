@@ -1,0 +1,49 @@
+<Window x:Class="FindYourSim.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        Title="FindYourSim — © 2026 OfficialMelock"
+        Width="1380"
+        Height="880"
+        MinWidth="1040"
+        MinHeight="680"
+        WindowStartupLocation="CenterScreen"
+        Background="#080A0F"
+        Foreground="#E2E8F0">
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="0"
+                      ResizeBorderThickness="6"
+                      GlassFrameThickness="1"
+                      CornerRadius="0" />
+    </WindowChrome.WindowChrome>
+
+    <Grid Background="#080A0F">
+        <!-- Instant dark loading state while WebView2 initializes (<250ms) -->
+        <StackPanel x:Name="BootOverlay"
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Center">
+            <TextBlock Text="FINDYOURSIM"
+                       Foreground="#E5A93B"
+                       FontFamily="Segoe UI Variable Display, Segoe UI"
+                       FontSize="26"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center" />
+            <TextBlock Text="DEEP-SEARCH ENGINE WIRD INITIALISIERT..."
+                       Foreground="#64748B"
+                       FontFamily="Cascadia Mono, Consolas"
+                       FontSize="11"
+                       Margin="0,8,0,0"
+                       HorizontalAlignment="Center" />
+            <TextBlock Text="© 2026 OfficialMelock · Publisher: OfficialMelock"
+                       Foreground="#475569"
+                       FontFamily="Segoe UI"
+                       FontSize="11"
+                       Margin="0,18,0,0"
+                       HorizontalAlignment="Center" />
+        </StackPanel>
+
+        <wv2:WebView2 x:Name="WebView"
+                      DefaultBackgroundColor="#080A0F"
+                      Visibility="Hidden" />
+    </Grid>
+</Window>

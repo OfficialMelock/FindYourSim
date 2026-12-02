@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="gold">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FindYourSim v3.0 GLOBAL — © 2026 OfficialMelock</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Custom Frameless Windows 11 Titlebar -->
+    <header class="titlebar" id="titlebar">
+      <div class="titlebar-brand" id="dragRegion">
+        <img src="logo.png" alt="FindYourSim" class="brand-logo" />
+        <div class="brand-text">
+          <div class="brand-name">FINDYOURSIM <span class="brand-badge">v3.0 GLOBAL</span></div>
+          <div class="brand-sub" data-i18n="brandSub">DEEP-SEARCH CARRIER INTELLIGENCE · BY OFFICIALMELOCK</div>
+        </div>
+      </div>
+
+      <!-- Global 20-Country + 200+ eSIM Region Selector -->
+      <div class="region-bar">
+        <div class="region-switcher" id="regionQuickBar">
+          <button class="region-btn active" data-region="DE"><span class="flag-chip">DE</span><span>DE</span></button>
+          <button class="region-btn" data-region="US"><span class="flag-chip">US</span><span>USA</span></button>
+          <button class="region-btn" data-region="AT"><span class="flag-chip">AT</span></button>
+          <button class="region-btn" data-region="CH"><span class="flag-chip">CH</span></button>
+          <button class="region-btn" data-region="UK"><span class="flag-chip">UK</span></button>
+        </div>
+
+        <div class="region-dropdown-wrap">
+          <button class="region-all-btn" id="btnRegionPicker">
+            <span id="activeRegionPillText">🌍 Alle 21 Länder</span>
+            <span class="caret">▾</span>
+          </button>
+          <div class="region-popover hidden" id="regionPopover">
+            <div class="popover-search-wrap">
+              <input type="text" id="regionSearchInput" placeholder="Land oder Währung suchen (z.B. Japan, FR, AUD, Global)..." />
+            </div>
+            <div class="popover-list" id="regionPopoverList"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Controls: Language DE/EN, Themes, FX, PDF/CSV/Info & Native Win Controls -->
+      <div class="titlebar-right">
+        <div class="lang-switcher" id="langSwitcher" title="Sprache wechseln / Switch Language">
+          <button class="lang-btn active" data-lang="de">DE</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <div class="theme-switcher" title="Theme">
+          <button class="theme-dot dot-gold active" data-theme="gold" title="Titanium Gold"></button>
+          <button class="theme-dot dot-carbon" data-theme="carbon" title="Stealth Carbon Cyan"></button>
+          <button class="theme-dot dot-emerald" data-theme="emerald" title="Tactical Emerald"></button>
+        </div>
+
+        <button class="util-btn" id="btnFxToggle" style="display:none;"><span id="fxLabel">→ EUR €</span></button>
+        <button class="util-btn util-pdf" id="btnExportPdf" title="PDF Report">PDF</button>
+        <button class="util-btn" id="btnExportCsv" title="CSV Export">CSV</button>
+        <button class="util-btn" id="btnAbout" data-i18n="btnInfo">Info</button>
+
+        <div class="win-controls">
+          <button class="win-btn" id="btnMin" title="Minimize">
+            <svg viewBox="0 0 12 12"><rect x="2" y="6" width="8" height="1.2" fill="currentColor"/></svg>
+          </button>
+          <button class="win-btn" id="btnMax" title="Maximize">
+            <svg viewBox="0 0 12 12"><rect x="2.2" y="2.2" width="7.6" height="7.6" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          </button>
+          <button class="win-btn win-close" id="btnClose" title="Close">
+            <svg viewBox="0 0 12 12"><path d="M2.5 2.5L9.5 9.5M9.5 2.5L2.5 9.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Live Deep-Search Command Strip + Current Tariff Savings Input -->
+    <section class="command-bar">
+      <div class="command-left">
+        <button class="btn-deepsearch" id="btnDeepSearch">
+          <span class="radar-dot"></span>
+          <span id="btnDeepSearchText">LIVE DEEP-SEARCH</span>
+        </button>
+        <div class="scan-status-block">
+          <div class="scan-top-row">
+            <span class="scan-headline" id="scanHeadline">Bereit für Live-Prüfung aller Anbieter</span>
+            <span class="scan-counter" id="scanCounter">0 / 0</span>
+          </div>
+          <div class="scan-progress-track">
+            <div class="scan-progress-fill" id="scanProgressFill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="savings-input-box" id="savingsInputBox">
+        <span class="savings-label" data-i18n="myPlanLabel">MEIN TARIF:</span>
+        <input type="number" id="currentSpendInput" min="0" max="50000" step="1" placeholder="35" />
+        <span class="savings-cur" id="savingsCur">€/Mon.</span>
+      </div>
+
+      <div class="command-right">
+        <div class="kpi-pill">
+          <span class="kpi-label" data-i18n="kpiProviders">ANBIETER</span>
+          <span class="kpi-val" id="kpiProviders">0</span>
+        </div>
+        <div class="kpi-pill">
+          <span class="kpi-label" data-i18n="kpiPlans">TARIFE</span>
+          <span class="kpi-val" id="kpiPlans">0</span>
+        </div>
+        <div class="kpi-pill kpi-live">
+          <span class="kpi-label" data-i18n="kpiLive">LIVE ONLINE</span>
+          <span class="kpi-val" id="kpiLive">—</span>
+        </div>
+        <button class="btn-console-toggle" id="btnToggleLog">
+          <span>Log</span>
+          <span class="log-badge" id="logCountBadge">0</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Collapsible Live HTTP Deep-Search Telemetry Console -->
+    <section class="telemetry-console collapsed" id="telemetryConsole">
+      <div class="console-header">
+        <span class="console-title" data-i18n="consoleTitle">⚡ LIVE DEEP-SEARCH HTTP TELEMETRIE (ECHTE HTTPS-ANBIETER-ABFRAGEN · KEINE SIMULATION)</span>
+        <span class="console-meta" id="consoleMeta">...</span>
+      </div>
+      <div class="console-body" id="consoleBody"></div>
+    </section>
+
+    <!-- Scrollable Main Workspace -->
+    <main class="main-scroll" id="mainScroll">
+      <div class="print-only-header" id="printHeader">
+        <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid #e5a93b; padding-bottom:10px; margin-bottom:14px;">
+          <div>
+            <div style="font-size:20px; font-weight:800; letter-spacing:0.08em; color:#f5c96b;" id="printTitleLine">FINDYOURSIM v3.0 — TARIF-ANALYSEBERICHT</div>
+            <div style="font-size:11px; color:#9aa7bd;" id="printMetaLine"></div>
+          </div>
+          <div style="text-align:right; font-family:Consolas,monospace; font-size:11px; color:#e5a93b;">
+            Publisher: OfficialMelock<br/>© 2026 OfficialMelock · All Rights Reserved
+          </div>
+        </div>
+      </div>
+
+      <!-- HERO: 4 GOLD-STAR WINNER CARDS (★) + Score Profile Bar -->
+      <section class="winners-section">
+        <div class="section-header-row">
+          <div>
+            <h1 class="section-title">
+              <span class="star-icon">★</span> <span data-i18n="heroTitlePrefix">TESTSIEGER</span> — <span id="heroRegionName">DEUTSCHLAND</span>
+            </h1>
+            <p class="section-sub" id="heroSubtitle"></p>
+          </div>
+
+          <div class="profile-bar" id="profileBar">
+            <span class="profile-kicker" data-i18n="profileKicker">PROFIL:</span>
+            <button class="profile-btn active" data-profile="balanced" data-i18n="profBalanced">Ausgewogen</button>
+            <button class="profile-btn" data-profile="budget" data-i18n="profBudget">Sparfuchs</button>
+            <button class="profile-btn" data-profile="network" data-i18n="profNetwork">Netz &amp; 5G</button>
+            <button class="profile-btn" data-profile="data" data-i18n="profData">Vielsurfer</button>
+            <button class="profile-btn" data-profile="travel" data-i18n="profTravel">Reise &amp; Flex</button>
+            <button class="profile-btn" data-profile="custom" data-i18n="profCustom">Custom 🎛</button>
+          </div>
+        </div>
+
+        <div class="custom-weights-bar hidden" id="customWeightsBar">
+          <div class="cw-item"><label><span data-i18n="cwPrice">Preis</span> <strong id="cwPriceVal">40%</strong></label><input type="range" id="cwPrice" min="5" max="80" value="40" /></div>
+          <div class="cw-item"><label><span data-i18n="cwData">Datenvolumen</span> <strong id="cwDataVal">24%</strong></label><input type="range" id="cwData" min="5" max="80" value="24" /></div>
+          <div class="cw-item"><label><span data-i18n="cwNet">Netz &amp; 5G</span> <strong id="cwNetVal">20%</strong></label><input type="range" id="cwNet" min="5" max="80" value="20" /></div>
+          <div class="cw-item"><label><span data-i18n="cwFlex">Flex &amp; Roaming</span> <strong id="cwFlexVal">16%</strong></label><input type="range" id="cwFlex" min="5" max="80" value="16" /></div>
+        </div>
+
+        <div class="winners-grid" id="winnersGrid"></div>
+      </section>
+
+      <!-- Navigation Tabs + SIM/eSIM Clean Separator + Filters -->
+      <section class="controls-panel">
+        <div class="tabs-row" id="tabsRow">
+          <button class="tab-btn active" data-tab="all"><span data-i18n="tabAll">Alle Tarife</span> <span class="tab-count" id="cntAll">0</span></button>
+          <button class="tab-btn" data-tab="sim_only"><span class="tab-star">★</span> <span data-i18n="tabSimOnly">Nur SIM</span> <span class="tab-count" id="cntSimOnly">0</span></button>
+          <button class="tab-btn" data-tab="sim_phone"><span class="tab-star">★</span> <span data-i18n="tabSimPhone">SIM + Handy</span> <span class="tab-count" id="cntSimPhone">0</span></button>
+          <button class="tab-btn" data-tab="prepaid"><span class="tab-star">★</span> <span data-i18n="tabPrepaid">Prepaid</span> <span class="tab-count" id="cntPrepaid">0</span></button>
+          <button class="tab-btn" data-tab="travel_esim"><span class="tab-star">★</span> <span data-i18n="tabTravel">Reise-eSIM</span> <span class="tab-count" id="cntTravel">0</span></button>
+          <button class="tab-btn" data-tab="providers"><span data-i18n="tabProviders">Anbieter</span> <span class="tab-count" id="cntProviders">0</span></button>
+          <button class="tab-btn tab-tool" data-tab="calculator" data-i18n="tabCalc">Handy-Rechner</button>
+          <button class="tab-btn tab-tool" data-tab="contracts"><span data-i18n="tabContracts">Vertragswächter</span> <span class="tab-count" id="cntContracts">0</span></button>
+          <button class="tab-btn tab-tool" data-tab="network_check" data-i18n="tabNetCheck">Netz-Check</button>
+          <button class="tab-btn tab-tool" data-tab="history" data-i18n="tabHistory">Historie &amp; Alarm</button>
+          <button class="tab-btn tab-tool" data-tab="radar"><span data-i18n="tabRadar">Markt-Radar</span> <span class="tab-count" id="cntRadar">0</span></button>
+        </div>
+
+        <div class="filters-row" id="filtersRow">
+          <!-- Clean Physical SIM vs. eSIM 4-Way Segmented Switcher -->
+          <div class="sim-format-switcher" id="simFormatSwitcher">
+            <button class="sim-fmt-btn active" data-fmt="all" data-i18n="fmtAll">Alle</button>
+            <button class="sim-fmt-btn" data-fmt="physical" data-i18n="fmtPhysical">▭ Physische SIM</button>
+            <button class="sim-fmt-btn" data-fmt="esim" data-i18n="fmtEsim">⚡ eSIM</button>
+            <button class="sim-fmt-btn" data-fmt="esim_only" data-i18n="fmtEsimOnly">⚡ Nur eSIM</button>
+          </div>
+
+          <div class="search-box">
+            <svg class="search-ico" viewBox="0 0 20 20" fill="none">
+              <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M13.5 13.5L17.5 17.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <input type="text" id="searchInput" placeholder="Suche Anbieter, Tarif, iPhone, Galaxy, Pixel..." />
+          </div>
+
+          <select id="networkFilter" class="filter-select"></select>
+
+          <select id="dataFilter" class="filter-select">
+            <option value="0" data-i18n="dataAll">Alle Daten</option>
+            <option value="15">≥ 15 GB</option>
+            <option value="25">≥ 25 GB</option>
+            <option value="50">≥ 50 GB</option>
+            <option value="100">≥ 100 GB</option>
+            <option value="-1" data-i18n="dataUnlim">Nur Unlimited</option>
+          </select>
+
+          <select id="sortSelect" class="filter-select">
+            <option value="score" data-i18n="sortScore">★ Profil-Score</option>
+            <option value="effective" data-i18n="sortEff">Effektivpreis</option>
+            <option value="monthly" data-i18n="sortMonthly">Monatspreis</option>
+            <option value="data" data-i18n="sortData">Datenvolumen</option>
+            <option value="ppgb" data-i18n="sortPpgb">Preis / GB</option>
+          </select>
+
+          <div class="chip-group">
+            <button class="filter-chip" id="chipFav">★ <span data-i18n="chipFavLabel">Merkliste</span> (<span id="favCount">0</span>)</button>
+            <button class="filter-chip" id="chip5g">5G</button>
+            <button class="filter-chip" id="chipFlex" data-i18n="chipFlexLabel">Flex</button>
+            <button class="filter-chip chip-reset" id="chipReset" data-i18n="chipResetLabel">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-area" id="contentArea"></section>
+    </main>
+
+    <!-- Floating Side-by-Side Comparison Dock -->
+    <div class="compare-dock hidden" id="compareDock">
+      <div class="compare-dock-info">
+        <span class="compare-badge" id="compareCountBadge">0 / 3</span>
+        <span id="compareDockNames"></span>
+      </div>
+      <div class="compare-dock-actions">
+        <button class="btn-sec" id="btnClearCompare" data-i18n="btnClear">Leeren</button>
+        <button class="btn-go" id="btnOpenCompare" data-i18n="btnOpenDuel">⚔️ Tarif-Duell</button>
+      </div>
+    </div>
+
+    <!-- Permanent Hard-Baked Copyright & Publisher Status Footer -->
+    <footer class="app-footer">
+      <div class="footer-left">
+        <span class="footer-dot"></span>
+        <span id="footerAudit"></span>
+        <span class="footer-sep">·</span>
+        <span id="footerRegulator"></span>
+      </div>
+      <div class="footer-right">
+        <button type="button" data-url="https://ko-fi.com/officialmelock" style="background:rgba(6,182,212,0.14); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; border-radius:6px; padding:2px 8px; font-size:10.5px; font-weight:700; cursor:pointer;">☕ Ko-fi</button>
+        <span class="footer-sep">·</span>
+        <span class="footer-pub">Publisher: <strong>OfficialMelock</strong></span>
+        <span class="footer-sep">·</span>
+        <span class="footer-copy"><strong>© 2026 OfficialMelock</strong> · FindYourSim v3.0</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Plan Detail & Cost-Math Inspector Modal -->
+  <div class="modal-backdrop hidden" id="detailModal">
+    <div class="modal-panel modal-large">
+      <div class="modal-header">
+        <div>
+          <div class="modal-kicker" id="detailKicker">TARIF-ANALYSE</div>
+          <h2 class="modal-title" id="detailTitle">—</h2>
+        </div>
+        <button class="modal-close" id="closeDetailModal">✕</button>
+      </div>
+      <div class="modal-body" id="detailBody"></div>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Tarif-Duell Modal -->
+  <div class="modal-backdrop hidden" id="compareModal">
+    <div class="modal-panel modal-xl">
+      <div class="modal-header">
+        <div>
+          <div class="modal-kicker" data-i18n="duelKicker">SIDE-BY-SIDE DIREKTVERGLEICH</div>
+          <h2 class="modal-title" data-i18n="duelTitle">⚔️ Tarif-Duell — Fakten auf einen Blick</h2>
+        </div>
+        <button class="modal-close" id="closeCompareModal">✕</button>
+      </div>
+      <div class="modal-body" id="compareBody"></div>
+    </div>
+  </div>
+
+  <!-- Info / Copyright Modal -->
+  <div class="modal-backdrop hidden" id="aboutModal">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div class="about-brand-row">
+          <img src="logo.png" alt="FindYourSim" class="about-logo" />
+          <div>
+            <div class="modal-kicker">WINDOWS DESKTOP APPLICATION · GLOBAL EDITION</div>
+            <h2 class="modal-title">FindYourSim v3.0.0</h2>
+          </div>
+        </div>
+        <button class="modal-close" id="closeAboutModal">✕</button>
+      </div>
+      <div class="modal-body" id="aboutBody"></div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

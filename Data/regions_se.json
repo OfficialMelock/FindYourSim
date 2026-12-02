@@ -1,0 +1,507 @@
+{
+  "code": "SE",
+  "name": "Schweden",
+  "nativeName": "Sverige (SE)",
+  "continent": "Europa",
+  "currencySymbol": "kr",
+  "currencyCode": "SEK",
+  "regulator": "PTS (Post- och telestyrelsen)",
+  "coverageMapName": "PTS Bredbandskartan (Official SE Map)",
+  "coverageMapUrl": "https://bredbandskartan.pts.se/",
+  "coverageNote": "Schweden nutzt fast ausschließlich flexible Monatsabos ohne Bindung (Hallon, Vimla, Comviq, Fello). Datenmitnahme ist Standard.",
+  "travelTargetLabel": "Travel eSIM (USA / Global)",
+  "lastCatalogAudit": "2026-12-01",
+  "networks": [
+    {
+      "id": "telia_se",
+      "name": "Telia 5G",
+      "shortName": "Telia",
+      "color": "#990AE3",
+      "qualityScore": 98,
+      "priorityInfo": "Telia (#1 Abdeckung Schweden/Norden)",
+      "description": "Bestes schwedisches Netz (Host für Fello)"
+    },
+    {
+      "id": "telenor_se",
+      "name": "Telenor / Tele2 5G",
+      "shortName": "Telenor/Tele2",
+      "color": "#00A1E4",
+      "qualityScore": 95,
+      "priorityInfo": "Net4Mobility 5G (Host für Vimla & Comviq)",
+      "description": "Gemeinsames Highspeed-5G-Netz"
+    },
+    {
+      "id": "tre_se",
+      "name": "Tre (3) 5G",
+      "shortName": "Tre",
+      "color": "#FF6A00",
+      "qualityScore": 91,
+      "priorityInfo": "Tre 5G (Host für Hallon)",
+      "description": "Starkes Stadt-5G-Netz"
+    },
+    {
+      "id": "travel",
+      "name": "Reise-eSIM (Multi-Carrier 5G)",
+      "shortName": "Travel eSIM",
+      "color": "#06B6D4",
+      "qualityScore": 90,
+      "priorityInfo": "Tier-1 Local 5G Roaming",
+      "description": "Instant digital travel eSIMs for international trips"
+    }
+  ],
+  "liveFeeds": [
+    {
+      "name": "PhoneArena News",
+      "url": "https://www.phonearena.com/feed/news",
+      "siteUrl": "https://www.phonearena.com/"
+    }
+  ],
+  "providers": [
+    {
+      "id": "telia_se",
+      "name": "Telia Sverige",
+      "corporateOwner": "Telia Company AB",
+      "providerType": "MNO (SE #1)",
+      "networkId": "telia_se",
+      "networkName": "Telia 5G",
+      "officialUrl": "https://www.telia.se/",
+      "checkUrl": "https://www.telia.se/",
+      "legitimacyNote": "Schwedens #1 Mobilfunknetz"
+    },
+    {
+      "id": "fello",
+      "name": "Fello",
+      "corporateOwner": "Telia Company AB",
+      "providerType": "Flanker Brand (Telia)",
+      "networkId": "telia_se",
+      "networkName": "Telia 5G",
+      "officialUrl": "https://www.fello.se/",
+      "checkUrl": "https://www.fello.se/",
+      "legitimacyNote": "Günstige Telia-Zweitmarke ohne Bindung"
+    },
+    {
+      "id": "vimla",
+      "name": "Vimla",
+      "corporateOwner": "Telenor Sverige AB",
+      "providerType": "Flanker Brand (Telenor)",
+      "networkId": "telenor_se",
+      "networkName": "Telenor 5G",
+      "officialUrl": "https://vimla.se/",
+      "checkUrl": "https://vimla.se/",
+      "legitimacyNote": "Sehr beliebter No-Contract-Anbieter im Telenor-Netz"
+    },
+    {
+      "id": "hallon",
+      "name": "Hallon",
+      "corporateOwner": "Hi3G Access AB (Tre)",
+      "providerType": "Flanker Brand (Tre)",
+      "networkId": "tre_se",
+      "networkName": "Tre 5G",
+      "officialUrl": "https://www.hallon.se/",
+      "checkUrl": "https://www.hallon.se/",
+      "legitimacyNote": "Günstige Tre-Zweitmarke (Abo & Kontantkort)"
+    },
+    {
+      "id": "comviq",
+      "name": "Comviq",
+      "corporateOwner": "Tele2 Sverige AB",
+      "providerType": "Flanker Brand (Tele2)",
+      "networkId": "telenor_se",
+      "networkName": "Tele2 5G",
+      "officialUrl": "https://www.comviq.se/",
+      "checkUrl": "https://www.comviq.se/",
+      "legitimacyNote": "Schwedens bekannteste Prepaid- & Budgetmarke"
+    },
+    {
+      "id": "tele2_se",
+      "name": "Tele2 / Telenor",
+      "corporateOwner": "Tele2 Sverige AB",
+      "providerType": "MNO (SE)",
+      "networkId": "telenor_se",
+      "networkName": "Tele2 5G",
+      "officialUrl": "https://www.tele2.se/",
+      "checkUrl": "https://www.tele2.se/",
+      "legitimacyNote": "Großer schwedischer 5G-Netzbetreiber"
+    },
+    {
+      "id": "ubigi",
+      "name": "Ubigi",
+      "corporateOwner": "Transatel (NTT Group)",
+      "providerType": "Travel eSIM (Tier-1)",
+      "networkId": "travel",
+      "networkName": "Tier-1 Roaming 5G",
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "checkUrl": "https://cellulardata.ubigi.com/",
+      "legitimacyNote": "Global NTT/Transatel Tier-1 eSIM carrier"
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "corporateOwner": "Airgsm Pte. Ltd.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.airalo.com/",
+      "checkUrl": "https://www.airalo.com/",
+      "legitimacyNote": "World's largest eSIM store covering 200+ destinations"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "corporateOwner": "Nord Security (NordVPN)",
+      "providerType": "Travel eSIM (Privacy)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://saily.com/",
+      "checkUrl": "https://saily.com/",
+      "legitimacyNote": "NordVPN-backed travel eSIM with ad-blocker & web protection"
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "corporateOwner": "Holafly Limited",
+      "providerType": "Travel eSIM (Unlimited)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://esim.holafly.com/",
+      "checkUrl": "https://esim.holafly.com/",
+      "legitimacyNote": "Unlimited daily travel eSIM specialist (200+ destinations)"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad eSIM",
+      "corporateOwner": "LotusFlare, Inc.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.getnomad.app/",
+      "checkUrl": "https://www.getnomad.app/",
+      "legitimacyNote": "LotusFlare travel eSIM with flexible data packs"
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "corporateOwner": "Circles.Life",
+      "providerType": "Travel eSIM (Perks)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.jetpacglobal.com/",
+      "checkUrl": "https://www.jetpacglobal.com/",
+      "legitimacyNote": "Circles.Life travel eSIM with SmartDelay airport lounge perks"
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "corporateOwner": "Roamless Inc.",
+      "providerType": "Travel eSIM (PAYG)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://roamless.com/",
+      "checkUrl": "https://roamless.com/",
+      "legitimacyNote": "Non-expiring PAYG global eSIM for 200+ countries"
+    }
+  ],
+  "plans": [
+    {
+      "id": "se-sim-hallon-25",
+      "providerId": "hallon",
+      "category": "sim_only",
+      "planName": "Hallon 25 GB 5G (Utan bindningstid)",
+      "networkId": "tre_se",
+      "networkPriority": "Tre 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 159.0,
+      "billingCycleLabel": "159 kr / månad (~14 €)",
+      "billingCycleDays": 30,
+      "dataGb": 25,
+      "dataLabel": "25 GB 5G (+spara surf)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 200,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Keine Bindung",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.hallon.se/",
+      "highlights": [
+        "25 GB 5G + Datenmitnahme bis 100 GB · keine Bindung"
+      ],
+      "caveats": [
+        "Oft erste 3 Monate ab 19–49 kr"
+      ]
+    },
+    {
+      "id": "se-sim-fello-24",
+      "providerId": "fello",
+      "category": "sim_only",
+      "planName": "Fello 24 GB (Telia #1 Netz)",
+      "networkId": "telia_se",
+      "networkPriority": "Telia 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 175.0,
+      "billingCycleLabel": "175 kr / månad (~15 €)",
+      "billingCycleDays": 30,
+      "dataGb": 24,
+      "dataLabel": "24 GB Telia 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Keine Bindung",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.fello.se/",
+      "highlights": [
+        "Original Telia #1 Netz zum Diskontpreis!"
+      ],
+      "caveats": [
+        "Personnummer für Standard-Abo"
+      ]
+    },
+    {
+      "id": "se-phone-tele2-iphone17",
+      "providerId": "tele2_se",
+      "category": "sim_phone",
+      "planName": "Tele2 Obegränsad 5G + iPhone 17",
+      "networkId": "telenor_se",
+      "networkPriority": "Tele2 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 599.0,
+      "billingCycleLabel": "599 kr / mån (24M)",
+      "billingCycleDays": 30,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G",
+      "isUnlimited": true,
+      "maxSpeedMbps": 500,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 24,
+      "contractLabel": "24 Monate",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.tele2.se/",
+      "highlights": [
+        "iPhone 17 + Unlimited Tele2 5G"
+      ],
+      "caveats": [
+        "24M Bindung"
+      ],
+      "phoneModel": "Apple iPhone 17 (256 GB)",
+      "phoneBrand": "Apple",
+      "phoneRetailValue": 10990.0,
+      "upfrontDevicePrice": 0.0,
+      "bundleTermMonths": 24,
+      "bundlePromoNote": "Effektiv 141 kr/Mon. (~12,50 €) für Unlimited 5G!"
+    },
+    {
+      "id": "se-prep-comviq-fast",
+      "providerId": "comviq",
+      "category": "prepaid",
+      "planName": "Comviq Fastpris 20 GB Kontantkort",
+      "networkId": "telenor_se",
+      "networkPriority": "Tele2 5G Prepaid",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 195.0,
+      "billingCycleLabel": "195 kr / 30 dagar",
+      "billingCycleDays": 30,
+      "dataGb": 20,
+      "dataLabel": "20 GB 5G Prepaid",
+      "isUnlimited": false,
+      "maxSpeedMbps": 200,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Kontantkort (Prepaid)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.comviq.se/",
+      "highlights": [
+        "Echte schwedische Prepaid-SIM (auch ohne Personnummer registrierbar)"
+      ],
+      "caveats": [
+        "BankID vereinfacht Registrierung"
+      ]
+    },
+    {
+      "id": "se-tr-ubigi",
+      "providerId": "ubigi",
+      "category": "travel_esim",
+      "planName": "Ubigi USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Tier-1 NTT 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 169.6,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "highlights": [
+        "Top price/GB ratio on Tier-1 5G networks",
+        "Reusable eSIM profile · unlimited hotspot"
+      ],
+      "caveats": [
+        "Data-only eSIM (use VoIP/WhatsApp for calls)"
+      ]
+    },
+    {
+      "id": "se-tr-roamless",
+      "providerId": "roamless",
+      "category": "travel_esim",
+      "planName": "Roamless USA / Global 10 GB PAYG",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "200+ Countries · Never Expires",
+      "travelDestination": "200+ Countries",
+      "monthlyPrice": 206.7,
+      "billingCycleLabel": "PAYG · Never Expires",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB PAYG (No Expiry)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (PAYG)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://roamless.com/",
+      "highlights": [
+        "Balance never expires across trips",
+        "Single global eSIM for 200+ countries"
+      ],
+      "caveats": [
+        "Pay-per-GB credit model"
+      ]
+    },
+    {
+      "id": "se-tr-saily",
+      "providerId": "saily",
+      "category": "travel_esim",
+      "planName": "Saily USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G + Nord",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 264.89,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G + Adblocker",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://saily.com/",
+      "highlights": [
+        "Built-in Nord Security adblocker saves ~20% data"
+      ],
+      "caveats": [
+        "Data-only eSIM"
+      ]
+    },
+    {
+      "id": "se-tr-airalo",
+      "providerId": "airalo",
+      "category": "travel_esim",
+      "planName": "Airalo USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 296.8,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.airalo.com/",
+      "highlights": [
+        "200+ destinations · Airmoney loyalty cashback"
+      ],
+      "caveats": [
+        "Higher price/GB than Ubigi"
+      ]
+    },
+    {
+      "id": "se-tr-holafly",
+      "providerId": "holafly",
+      "category": "travel_esim",
+      "planName": "Holafly USA / Global Unlimited (15d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G Unlimited",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 529.89,
+      "billingCycleLabel": "One-time · 15 Days Unlimited",
+      "billingCycleDays": 15,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G (15 Days)",
+      "isUnlimited": true,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (15d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://esim.holafly.com/",
+      "highlights": [
+        "Unlimited travel data without counting GBs"
+      ],
+      "caveats": [
+        "Hotspot limited to 1 GB/day"
+      ]
+    }
+  ]
+}

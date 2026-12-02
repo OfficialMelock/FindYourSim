@@ -1,0 +1,516 @@
+{
+  "code": "PL",
+  "name": "Polen",
+  "nativeName": "Polska (PL)",
+  "continent": "Europa",
+  "currencySymbol": "zł",
+  "currencyCode": "PLN",
+  "regulator": "UKE (Urząd Komunikacji Elektronicznej)",
+  "coverageMapName": "UKE Mobile Coverage Map (Polska)",
+  "coverageMapUrl": "https://www.uke.gov.pl/",
+  "coverageNote": "Polen bietet extrem günstige 5G-Tarife (25–40 PLN ≈ 6–9 € für 50–100+ GB). Registrierung mit Ausweis/Pass ist gesetzlich vorgeschrieben.",
+  "travelTargetLabel": "Travel eSIM (USA / Global)",
+  "lastCatalogAudit": "2026-12-01",
+  "networks": [
+    {
+      "id": "orange_pl",
+      "name": "Orange PL 5G",
+      "shortName": "Orange PL",
+      "color": "#FF7900",
+      "qualityScore": 95,
+      "priorityInfo": "Orange 5G + nju mobile",
+      "description": "Starkes landesweites 5G-Netz in Polen"
+    },
+    {
+      "id": "play_pl",
+      "name": "Play 5G",
+      "shortName": "Play",
+      "color": "#6F2C91",
+      "qualityScore": 94,
+      "priorityInfo": "Play 5G (Iliad Group)",
+      "description": "Größter polnischer Mobilfunkanbieter"
+    },
+    {
+      "id": "tmobile_pl",
+      "name": "T-Mobile PL 5G",
+      "shortName": "T-Mobile PL",
+      "color": "#E20074",
+      "qualityScore": 95,
+      "priorityInfo": "T-Mobile 5G Bardziej",
+      "description": "Top-5G-Geschwindigkeiten in Polen"
+    },
+    {
+      "id": "plus_pl",
+      "name": "Plus 5G",
+      "shortName": "Plus",
+      "color": "#00A651",
+      "qualityScore": 91,
+      "priorityInfo": "Plus 5G Ultra",
+      "description": "Pionier beim 5G-Ausbau in Polen"
+    },
+    {
+      "id": "travel",
+      "name": "Reise-eSIM (Multi-Carrier 5G)",
+      "shortName": "Travel eSIM",
+      "color": "#06B6D4",
+      "qualityScore": 90,
+      "priorityInfo": "Tier-1 Local 5G Roaming",
+      "description": "Instant digital travel eSIMs for international trips"
+    }
+  ],
+  "liveFeeds": [
+    {
+      "name": "teltarif.de Mobilfunk",
+      "url": "https://www.teltarif.de/feed/news/20.rss2",
+      "siteUrl": "https://www.teltarif.de/"
+    }
+  ],
+  "providers": [
+    {
+      "id": "play_pl",
+      "name": "Play",
+      "corporateOwner": "P4 Sp. z o.o. (Iliad)",
+      "providerType": "MNO (Poland)",
+      "networkId": "play_pl",
+      "networkName": "Play 5G",
+      "officialUrl": "https://www.play.pl/",
+      "checkUrl": "https://www.play.pl/",
+      "legitimacyNote": "Größter polnischer Mobilfunk-Netzbetreiber"
+    },
+    {
+      "id": "orange_pl",
+      "name": "Orange Polska",
+      "corporateOwner": "Orange Polska S.A.",
+      "providerType": "MNO (Poland)",
+      "networkId": "orange_pl",
+      "networkName": "Orange PL 5G",
+      "officialUrl": "https://www.orange.pl/",
+      "checkUrl": "https://www.orange.pl/",
+      "legitimacyNote": "Großer polnischer Netzbetreiber + Orange Flex App"
+    },
+    {
+      "id": "nju_pl",
+      "name": "nju mobile",
+      "corporateOwner": "Orange Polska S.A.",
+      "providerType": "Flanker Brand (Orange)",
+      "networkId": "orange_pl",
+      "networkName": "Orange PL 5G",
+      "officialUrl": "https://www.njumobile.pl/",
+      "checkUrl": "https://www.njumobile.pl/",
+      "legitimacyNote": "No-Contract-Zweitmarke von Orange Polska"
+    },
+    {
+      "id": "tmobile_pl",
+      "name": "T-Mobile Polska",
+      "corporateOwner": "T-Mobile Polska S.A.",
+      "providerType": "MNO (Poland)",
+      "networkId": "tmobile_pl",
+      "networkName": "T-Mobile PL 5G",
+      "officialUrl": "https://www.t-mobile.pl/",
+      "checkUrl": "https://www.t-mobile.pl/",
+      "legitimacyNote": "Deutsche Telekom Tochter in Polen"
+    },
+    {
+      "id": "plus_pl",
+      "name": "Plus / Plush",
+      "corporateOwner": "Polkomtel Sp. z o.o.",
+      "providerType": "MNO (Poland)",
+      "networkId": "plus_pl",
+      "networkName": "Plus 5G",
+      "officialUrl": "https://www.plus.pl/",
+      "checkUrl": "https://www.plus.pl/",
+      "legitimacyNote": "Großer polnischer Netzbetreiber + Plush"
+    },
+    {
+      "id": "viking_pl",
+      "name": "Mobile Vikings PL",
+      "corporateOwner": "VikingCo Poland",
+      "providerType": "MVNO (Play)",
+      "networkId": "play_pl",
+      "networkName": "Play 5G",
+      "officialUrl": "https://mobilevikings.pl/",
+      "checkUrl": "https://mobilevikings.pl/",
+      "legitimacyNote": "Beliebter Prepaid-MVNO im Play 5G-Netz"
+    },
+    {
+      "id": "ubigi",
+      "name": "Ubigi",
+      "corporateOwner": "Transatel (NTT Group)",
+      "providerType": "Travel eSIM (Tier-1)",
+      "networkId": "travel",
+      "networkName": "Tier-1 Roaming 5G",
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "checkUrl": "https://cellulardata.ubigi.com/",
+      "legitimacyNote": "Global NTT/Transatel Tier-1 eSIM carrier"
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "corporateOwner": "Airgsm Pte. Ltd.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.airalo.com/",
+      "checkUrl": "https://www.airalo.com/",
+      "legitimacyNote": "World's largest eSIM store covering 200+ destinations"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "corporateOwner": "Nord Security (NordVPN)",
+      "providerType": "Travel eSIM (Privacy)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://saily.com/",
+      "checkUrl": "https://saily.com/",
+      "legitimacyNote": "NordVPN-backed travel eSIM with ad-blocker & web protection"
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "corporateOwner": "Holafly Limited",
+      "providerType": "Travel eSIM (Unlimited)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://esim.holafly.com/",
+      "checkUrl": "https://esim.holafly.com/",
+      "legitimacyNote": "Unlimited daily travel eSIM specialist (200+ destinations)"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad eSIM",
+      "corporateOwner": "LotusFlare, Inc.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.getnomad.app/",
+      "checkUrl": "https://www.getnomad.app/",
+      "legitimacyNote": "LotusFlare travel eSIM with flexible data packs"
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "corporateOwner": "Circles.Life",
+      "providerType": "Travel eSIM (Perks)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.jetpacglobal.com/",
+      "checkUrl": "https://www.jetpacglobal.com/",
+      "legitimacyNote": "Circles.Life travel eSIM with SmartDelay airport lounge perks"
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "corporateOwner": "Roamless Inc.",
+      "providerType": "Travel eSIM (PAYG)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://roamless.com/",
+      "checkUrl": "https://roamless.com/",
+      "legitimacyNote": "Non-expiring PAYG global eSIM for 200+ countries"
+    }
+  ],
+  "plans": [
+    {
+      "id": "pl-sim-nju-60",
+      "providerId": "nju_pl",
+      "category": "sim_only",
+      "planName": "nju Subskrypcja 60 GB 5G (wächst bis 180 GB!)",
+      "networkId": "orange_pl",
+      "networkPriority": "Orange PL 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 29.0,
+      "billingCycleLabel": "29,00 zł / Monat (~6,80 €)",
+      "billingCycleDays": 30,
+      "dataGb": 60,
+      "dataLabel": "60 GB 5G (wächst mit Treue)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Monatlich kündbar",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.njumobile.pl/",
+      "highlights": [
+        "60 GB Orange 5G für nur 29 PLN (~6,80 €) — wächst automatisch auf 180 GB!"
+      ],
+      "caveats": [
+        "Polnische ID/PESEL für Online-Abschluss"
+      ]
+    },
+    {
+      "id": "pl-sim-orangeflex",
+      "providerId": "orange_pl",
+      "category": "sim_only",
+      "planName": "Orange Flex 75 GB 5G (App + Multi-eSIM)",
+      "networkId": "orange_pl",
+      "networkPriority": "Orange PL 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 35.0,
+      "billingCycleLabel": "35,00 zł / Monat (~8,20 €)",
+      "billingCycleDays": 30,
+      "dataGb": 75,
+      "dataLabel": "75 GB 5G + gratis 2. eSIM",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Monatlich per App",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.orange.pl/",
+      "highlights": [
+        "Reines App-Abo mit kostenloser Extra-SIM/eSIM & 5G!"
+      ],
+      "caveats": [
+        "Kreditkarte/BLIK"
+      ]
+    },
+    {
+      "id": "pl-phone-play-s25",
+      "providerId": "play_pl",
+      "category": "sim_phone",
+      "planName": "Play M 5G + Samsung Galaxy S25",
+      "networkId": "play_pl",
+      "networkPriority": "Play 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 155.0,
+      "billingCycleLabel": "155,00 zł / Mon. (24M)",
+      "billingCycleDays": 30,
+      "dataGb": 120,
+      "dataLabel": "120 GB Play 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 400,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 24,
+      "contractLabel": "24 Monate",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.play.pl/",
+      "highlights": [
+        "Galaxy S25 im Play 5G Bundle ab 1 zł Anzahlung"
+      ],
+      "caveats": [
+        "24M Bindung"
+      ],
+      "phoneModel": "Samsung Galaxy S25 (128 GB)",
+      "phoneBrand": "Samsung",
+      "phoneRetailValue": 2899.0,
+      "upfrontDevicePrice": 1.0,
+      "bundleTermMonths": 24,
+      "bundlePromoNote": "Effektiv 34,25 zł/Mon. (~8 €) nach Galaxy S25 Wert!"
+    },
+    {
+      "id": "pl-prep-play-karte",
+      "providerId": "play_pl",
+      "category": "prepaid",
+      "planName": "Play na Kartę L (50 GB+ 5G)",
+      "networkId": "play_pl",
+      "networkPriority": "Play 5G Prepaid",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 35.0,
+      "billingCycleLabel": "35,00 zł / 30 Tage",
+      "billingCycleDays": 30,
+      "dataGb": 50,
+      "dataLabel": "50 GB 5G (+Boni bis 200 GB)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Prepaid (na kartę)",
+      "setupFee": 5.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.play.pl/",
+      "highlights": [
+        "Riesige Prepaid-Datenpakete für ~8 €/Monat!"
+      ],
+      "caveats": [
+        "Ausweis-Registrierung gesetzlich Pflicht"
+      ]
+    },
+    {
+      "id": "pl-tr-ubigi",
+      "providerId": "ubigi",
+      "category": "travel_esim",
+      "planName": "Ubigi USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Tier-1 NTT 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 64.8,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "highlights": [
+        "Top price/GB ratio on Tier-1 5G networks",
+        "Reusable eSIM profile · unlimited hotspot"
+      ],
+      "caveats": [
+        "Data-only eSIM (use VoIP/WhatsApp for calls)"
+      ]
+    },
+    {
+      "id": "pl-tr-roamless",
+      "providerId": "roamless",
+      "category": "travel_esim",
+      "planName": "Roamless USA / Global 10 GB PAYG",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "200+ Countries · Never Expires",
+      "travelDestination": "200+ Countries",
+      "monthlyPrice": 78.97,
+      "billingCycleLabel": "PAYG · Never Expires",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB PAYG (No Expiry)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (PAYG)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://roamless.com/",
+      "highlights": [
+        "Balance never expires across trips",
+        "Single global eSIM for 200+ countries"
+      ],
+      "caveats": [
+        "Pay-per-GB credit model"
+      ]
+    },
+    {
+      "id": "pl-tr-saily",
+      "providerId": "saily",
+      "category": "travel_esim",
+      "planName": "Saily USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G + Nord",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 101.21,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G + Adblocker",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://saily.com/",
+      "highlights": [
+        "Built-in Nord Security adblocker saves ~20% data"
+      ],
+      "caveats": [
+        "Data-only eSIM"
+      ]
+    },
+    {
+      "id": "pl-tr-airalo",
+      "providerId": "airalo",
+      "category": "travel_esim",
+      "planName": "Airalo USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 113.4,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.airalo.com/",
+      "highlights": [
+        "200+ destinations · Airmoney loyalty cashback"
+      ],
+      "caveats": [
+        "Higher price/GB than Ubigi"
+      ]
+    },
+    {
+      "id": "pl-tr-holafly",
+      "providerId": "holafly",
+      "category": "travel_esim",
+      "planName": "Holafly USA / Global Unlimited (15d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G Unlimited",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 202.46,
+      "billingCycleLabel": "One-time · 15 Days Unlimited",
+      "billingCycleDays": 15,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G (15 Days)",
+      "isUnlimited": true,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (15d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://esim.holafly.com/",
+      "highlights": [
+        "Unlimited travel data without counting GBs"
+      ],
+      "caveats": [
+        "Hotspot limited to 1 GB/day"
+      ]
+    }
+  ]
+}

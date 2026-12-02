@@ -1,0 +1,527 @@
+{
+  "code": "PT",
+  "name": "Portugal",
+  "nativeName": "Portugal (PT)",
+  "continent": "Europa",
+  "currencySymbol": "€",
+  "currencyCode": "EUR",
+  "regulator": "ANACOM (Portugal)",
+  "coverageMapName": "ANACOM GEO.ANACOM Coverage (PT)",
+  "coverageMapUrl": "https://geo.anacom.pt/",
+  "coverageNote": "DIGI Portugal hat den Markt komplett umgekrempelt: 50 GB 5G ab 4 € und Unlimited ab 7 € — WOO, Amigo und UZO sind nachgezogen!",
+  "travelTargetLabel": "Travel eSIM (USA / Global)",
+  "lastCatalogAudit": "2026-12-01",
+  "networks": [
+    {
+      "id": "meo",
+      "name": "MEO 5G",
+      "shortName": "MEO",
+      "color": "#0099A8",
+      "qualityScore": 96,
+      "priorityInfo": "Altice MEO & UZO 5G",
+      "description": "Stärkste Abdeckung in Portugal"
+    },
+    {
+      "id": "vodafone_pt",
+      "name": "Vodafone PT 5G",
+      "shortName": "Vodafone PT",
+      "color": "#E60000",
+      "qualityScore": 95,
+      "priorityInfo": "Vodafone PT & Amigo 5G",
+      "description": "Sehr starkes 5G-Netz in Portugal"
+    },
+    {
+      "id": "nos",
+      "name": "NOS 5G",
+      "shortName": "NOS",
+      "color": "#111827",
+      "qualityScore": 94,
+      "priorityInfo": "NOS & WOO 5G",
+      "description": "Top-5G-Speeds (Host für WOO)"
+    },
+    {
+      "id": "digi_pt",
+      "name": "DIGI Portugal 5G",
+      "shortName": "DIGI PT",
+      "color": "#0056B3",
+      "qualityScore": 88,
+      "priorityInfo": "4. MNO · Kampfpreise ab 4 €",
+      "description": "Neues 4. Mobilfunknetz in Portugal"
+    },
+    {
+      "id": "travel",
+      "name": "Reise-eSIM (Multi-Carrier 5G)",
+      "shortName": "Travel eSIM",
+      "color": "#06B6D4",
+      "qualityScore": 90,
+      "priorityInfo": "Tier-1 Local 5G Roaming",
+      "description": "Instant digital travel eSIMs for international trips"
+    }
+  ],
+  "liveFeeds": [
+    {
+      "name": "teltarif.de Mobilfunk",
+      "url": "https://www.teltarif.de/feed/news/20.rss2",
+      "siteUrl": "https://www.teltarif.de/"
+    }
+  ],
+  "providers": [
+    {
+      "id": "digi_pt",
+      "name": "DIGI Portugal",
+      "corporateOwner": "DIGI Portugal Lda.",
+      "providerType": "4th MNO (Disruptor)",
+      "networkId": "digi_pt",
+      "networkName": "DIGI Portugal 5G",
+      "officialUrl": "https://www.digi.pt/",
+      "checkUrl": "https://www.digi.pt/",
+      "legitimacyNote": "4. portugiesischer Netzbetreiber (50 GB ab 4 €!)"
+    },
+    {
+      "id": "woo",
+      "name": "WOO",
+      "corporateOwner": "NOS Comunicações",
+      "providerType": "Flanker Brand (NOS)",
+      "networkId": "nos",
+      "networkName": "NOS 5G",
+      "officialUrl": "https://www.woo.pt/",
+      "checkUrl": "https://www.woo.pt/",
+      "legitimacyNote": "App-basierte NOS-Zweitmarke ohne Bindung"
+    },
+    {
+      "id": "amigo_pt",
+      "name": "amigo",
+      "corporateOwner": "Vodafone Portugal",
+      "providerType": "Flanker Brand (Vodafone)",
+      "networkId": "vodafone_pt",
+      "networkName": "Vodafone PT 5G",
+      "officialUrl": "https://www.oteuamigo.pt/",
+      "checkUrl": "https://www.oteuamigo.pt/",
+      "legitimacyNote": "Digitale Discount-Marke von Vodafone Portugal"
+    },
+    {
+      "id": "uzo",
+      "name": "UZO",
+      "corporateOwner": "MEO / Altice Portugal",
+      "providerType": "Flanker Brand (MEO)",
+      "networkId": "meo",
+      "networkName": "MEO 5G",
+      "officialUrl": "https://www.uzo.pt/",
+      "checkUrl": "https://www.uzo.pt/",
+      "legitimacyNote": "Günstige MEO-Zweitmarke"
+    },
+    {
+      "id": "meo",
+      "name": "MEO",
+      "corporateOwner": "MEO S.A.",
+      "providerType": "MNO (PT)",
+      "networkId": "meo",
+      "networkName": "MEO 5G",
+      "officialUrl": "https://www.meo.pt/",
+      "checkUrl": "https://www.meo.pt/",
+      "legitimacyNote": "Portugals größter Telekom-Anbieter"
+    },
+    {
+      "id": "vodafone_pt",
+      "name": "Vodafone PT",
+      "corporateOwner": "Vodafone Portugal",
+      "providerType": "MNO (PT)",
+      "networkId": "vodafone_pt",
+      "networkName": "Vodafone PT 5G",
+      "officialUrl": "https://www.vodafone.pt/",
+      "checkUrl": "https://www.vodafone.pt/",
+      "legitimacyNote": "Großer portugiesischer Netzbetreiber"
+    },
+    {
+      "id": "nos",
+      "name": "NOS",
+      "corporateOwner": "NOS S.G.P.S.",
+      "providerType": "MNO (PT)",
+      "networkId": "nos",
+      "networkName": "NOS 5G",
+      "officialUrl": "https://www.nos.pt/",
+      "checkUrl": "https://www.nos.pt/",
+      "legitimacyNote": "Führendes portugiesisches 5G-Netz"
+    },
+    {
+      "id": "ubigi",
+      "name": "Ubigi",
+      "corporateOwner": "Transatel (NTT Group)",
+      "providerType": "Travel eSIM (Tier-1)",
+      "networkId": "travel",
+      "networkName": "Tier-1 Roaming 5G",
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "checkUrl": "https://cellulardata.ubigi.com/",
+      "legitimacyNote": "Global NTT/Transatel Tier-1 eSIM carrier"
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "corporateOwner": "Airgsm Pte. Ltd.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.airalo.com/",
+      "checkUrl": "https://www.airalo.com/",
+      "legitimacyNote": "World's largest eSIM store covering 200+ destinations"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "corporateOwner": "Nord Security (NordVPN)",
+      "providerType": "Travel eSIM (Privacy)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://saily.com/",
+      "checkUrl": "https://saily.com/",
+      "legitimacyNote": "NordVPN-backed travel eSIM with ad-blocker & web protection"
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "corporateOwner": "Holafly Limited",
+      "providerType": "Travel eSIM (Unlimited)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://esim.holafly.com/",
+      "checkUrl": "https://esim.holafly.com/",
+      "legitimacyNote": "Unlimited daily travel eSIM specialist (200+ destinations)"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad eSIM",
+      "corporateOwner": "LotusFlare, Inc.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.getnomad.app/",
+      "checkUrl": "https://www.getnomad.app/",
+      "legitimacyNote": "LotusFlare travel eSIM with flexible data packs"
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "corporateOwner": "Circles.Life",
+      "providerType": "Travel eSIM (Perks)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.jetpacglobal.com/",
+      "checkUrl": "https://www.jetpacglobal.com/",
+      "legitimacyNote": "Circles.Life travel eSIM with SmartDelay airport lounge perks"
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "corporateOwner": "Roamless Inc.",
+      "providerType": "Travel eSIM (PAYG)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://roamless.com/",
+      "checkUrl": "https://roamless.com/",
+      "legitimacyNote": "Non-expiring PAYG global eSIM for 200+ countries"
+    }
+  ],
+  "plans": [
+    {
+      "id": "pt-sim-digi-50",
+      "providerId": "digi_pt",
+      "category": "sim_only",
+      "planName": "DIGI 50 GB 5G (4 €/Mon.!)",
+      "networkId": "digi_pt",
+      "networkPriority": "DIGI 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 4.0,
+      "billingCycleLabel": "4,00 € / Monat",
+      "billingCycleDays": 30,
+      "dataGb": 50,
+      "dataLabel": "50 GB 5G (Unlim. 7 €)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 200,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Sem Fidelização",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.digi.pt/",
+      "highlights": [
+        "Europas wohl aggressivster Preis: 50 GB 5G für 4 € (Unlimited 7 €)!"
+      ],
+      "caveats": [
+        "Metro/Indoor-Ausbau teils noch im Wachstum"
+      ]
+    },
+    {
+      "id": "pt-sim-woo-100",
+      "providerId": "woo",
+      "category": "sim_only",
+      "planName": "WOO 100 GB 5G (NOS-Netz)",
+      "networkId": "nos",
+      "networkPriority": "NOS 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 8.0,
+      "billingCycleLabel": "8,00 € / Monat",
+      "billingCycleDays": 30,
+      "dataGb": 100,
+      "dataLabel": "100 GB NOS 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Sem Fidelização",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.woo.pt/",
+      "highlights": [
+        "100 GB im Top-NOS-5G-Netz für 8 €/Mon. per App & eSIM!"
+      ],
+      "caveats": [
+        "App-only Support"
+      ]
+    },
+    {
+      "id": "pt-phone-meo-s25",
+      "providerId": "meo",
+      "category": "sim_phone",
+      "planName": "MEO Unlimited 5G + Galaxy S25",
+      "networkId": "meo",
+      "networkPriority": "MEO 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 39.99,
+      "billingCycleLabel": "39,99 € / Mon. (24M)",
+      "billingCycleDays": 30,
+      "dataGb": -1,
+      "dataLabel": "Unlimited MEO 5G",
+      "isUnlimited": true,
+      "maxSpeedMbps": 400,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 24,
+      "contractLabel": "24 Monate",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.meo.pt/",
+      "highlights": [
+        "Galaxy S25 + Unlimited MEO 5G"
+      ],
+      "caveats": [
+        "24M Bindung"
+      ],
+      "phoneModel": "Samsung Galaxy S25 (128 GB)",
+      "phoneBrand": "Samsung",
+      "phoneRetailValue": 649.0,
+      "upfrontDevicePrice": 0.0,
+      "bundleTermMonths": 24,
+      "bundlePromoNote": "Effektiv 12,95 €/Mon. für Unlimited MEO 5G!"
+    },
+    {
+      "id": "pt-prep-uzo-100",
+      "providerId": "uzo",
+      "category": "prepaid",
+      "planName": "UZO Pré-Pago 100 GB 5G (MEO)",
+      "networkId": "meo",
+      "networkPriority": "MEO 5G Prepaid",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 8.0,
+      "billingCycleLabel": "8,00 € / 30 Tage",
+      "billingCycleDays": 30,
+      "dataGb": 100,
+      "dataLabel": "100 GB MEO 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Pré-Pago (Prepaid)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.uzo.pt/",
+      "highlights": [
+        "100 GB im starken MEO-Netz als Prepaid für 8 €!"
+      ],
+      "caveats": [
+        "NIF optional"
+      ]
+    },
+    {
+      "id": "pt-tr-ubigi",
+      "providerId": "ubigi",
+      "category": "travel_esim",
+      "planName": "Ubigi USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Tier-1 NTT 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 14.72,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "highlights": [
+        "Top price/GB ratio on Tier-1 5G networks",
+        "Reusable eSIM profile · unlimited hotspot"
+      ],
+      "caveats": [
+        "Data-only eSIM (use VoIP/WhatsApp for calls)"
+      ]
+    },
+    {
+      "id": "pt-tr-roamless",
+      "providerId": "roamless",
+      "category": "travel_esim",
+      "planName": "Roamless USA / Global 10 GB PAYG",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "200+ Countries · Never Expires",
+      "travelDestination": "200+ Countries",
+      "monthlyPrice": 17.94,
+      "billingCycleLabel": "PAYG · Never Expires",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB PAYG (No Expiry)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (PAYG)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://roamless.com/",
+      "highlights": [
+        "Balance never expires across trips",
+        "Single global eSIM for 200+ countries"
+      ],
+      "caveats": [
+        "Pay-per-GB credit model"
+      ]
+    },
+    {
+      "id": "pt-tr-saily",
+      "providerId": "saily",
+      "category": "travel_esim",
+      "planName": "Saily USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G + Nord",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 22.99,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G + Adblocker",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://saily.com/",
+      "highlights": [
+        "Built-in Nord Security adblocker saves ~20% data"
+      ],
+      "caveats": [
+        "Data-only eSIM"
+      ]
+    },
+    {
+      "id": "pt-tr-airalo",
+      "providerId": "airalo",
+      "category": "travel_esim",
+      "planName": "Airalo USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 25.76,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.airalo.com/",
+      "highlights": [
+        "200+ destinations · Airmoney loyalty cashback"
+      ],
+      "caveats": [
+        "Higher price/GB than Ubigi"
+      ]
+    },
+    {
+      "id": "pt-tr-holafly",
+      "providerId": "holafly",
+      "category": "travel_esim",
+      "planName": "Holafly USA / Global Unlimited (15d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G Unlimited",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 45.99,
+      "billingCycleLabel": "One-time · 15 Days Unlimited",
+      "billingCycleDays": 15,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G (15 Days)",
+      "isUnlimited": true,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (15d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://esim.holafly.com/",
+      "highlights": [
+        "Unlimited travel data without counting GBs"
+      ],
+      "caveats": [
+        "Hotspot limited to 1 GB/day"
+      ]
+    }
+  ]
+}

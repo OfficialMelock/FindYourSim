@@ -1,0 +1,13 @@
+# .NET / WPF build outputs
+bin/
+obj/
+dist/
+release/
+.vs/
+*.exe
+*.pdb
+*.user
+
+# Local secrets
+*.env
+.env*

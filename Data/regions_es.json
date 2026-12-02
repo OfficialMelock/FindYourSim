@@ -1,0 +1,573 @@
+{
+  "code": "ES",
+  "name": "Spanien",
+  "nativeName": "España (ES)",
+  "continent": "Europa",
+  "currencySymbol": "€",
+  "currencyCode": "EUR",
+  "regulator": "CNMC (España)",
+  "coverageMapName": "Cobertura Móvil Oficial (España)",
+  "coverageMapUrl": "https://avancedigital.mineco.gob.es/",
+  "coverageNote": "Digi Spain, Simyo und Lowi bieten extrem günstige Tarife unter 10 €. In Spanien ist für Prepaid (Prepago) gesetzlich ein Ausweis/Reisepass (NIE) nötig.",
+  "travelTargetLabel": "Travel eSIM (USA / Global)",
+  "lastCatalogAudit": "2026-12-01",
+  "networks": [
+    {
+      "id": "movistar",
+      "name": "Movistar 5G",
+      "shortName": "Movistar",
+      "color": "#019DF4",
+      "qualityScore": 96,
+      "priorityInfo": "Telefónica Movistar (#1 Abdeckung ES)",
+      "description": "Stärkste Abdeckung in Spanien (Host für Digi & O2 ES)"
+    },
+    {
+      "id": "masorange",
+      "name": "MasOrange 5G",
+      "shortName": "MasOrange",
+      "color": "#FF7900",
+      "qualityScore": 94,
+      "priorityInfo": "Größter Kundenstamm ES (Orange+MásMóvil)",
+      "description": "Fusioniertes Orange + Yoigo/MásMóvil 5G-Netz"
+    },
+    {
+      "id": "vodafone_es",
+      "name": "Vodafone ES 5G",
+      "shortName": "Vodafone ES",
+      "color": "#E60000",
+      "qualityScore": 92,
+      "priorityInfo": "Vodafone ES & Lowi 5G",
+      "description": "Starkes 5G-Netz in Städten & Küsten"
+    },
+    {
+      "id": "travel",
+      "name": "Reise-eSIM (Multi-Carrier 5G)",
+      "shortName": "Travel eSIM",
+      "color": "#06B6D4",
+      "qualityScore": 90,
+      "priorityInfo": "Tier-1 Local 5G Roaming",
+      "description": "Instant digital travel eSIMs for international trips"
+    }
+  ],
+  "liveFeeds": [
+    {
+      "name": "teltarif.de Mobilfunk",
+      "url": "https://www.teltarif.de/feed/news/20.rss2",
+      "siteUrl": "https://www.teltarif.de/"
+    }
+  ],
+  "providers": [
+    {
+      "id": "movistar",
+      "name": "Movistar",
+      "corporateOwner": "Telefónica de España",
+      "providerType": "MNO (Spain)",
+      "networkId": "movistar",
+      "networkName": "Movistar 5G",
+      "officialUrl": "https://www.movistar.es/",
+      "checkUrl": "https://www.movistar.es/",
+      "legitimacyNote": "Spaniens größter Netzbetreiber"
+    },
+    {
+      "id": "o2_es",
+      "name": "O2 España",
+      "corporateOwner": "Telefónica de España",
+      "providerType": "Flanker Brand (Movistar)",
+      "networkId": "movistar",
+      "networkName": "Movistar 5G",
+      "officialUrl": "https://o2online.es/",
+      "checkUrl": "https://o2online.es/",
+      "legitimacyNote": "Transparente Telefónica-Zweitmarke ohne Bindung"
+    },
+    {
+      "id": "digi_es",
+      "name": "DIGI Spain",
+      "corporateOwner": "DIGI Spain Telecom S.L.",
+      "providerType": "MVNO / 4th MNO (Movistar)",
+      "networkId": "movistar",
+      "networkName": "Movistar 5G",
+      "officialUrl": "https://www.digimobil.es/",
+      "checkUrl": "https://www.digimobil.es/",
+      "legitimacyNote": "Spaniens Preis-Leistungs-Champion im Movistar-Netz"
+    },
+    {
+      "id": "simyo_es",
+      "name": "Simyo ES",
+      "corporateOwner": "MasOrange",
+      "providerType": "Flanker Brand (MasOrange)",
+      "networkId": "masorange",
+      "networkName": "MasOrange 5G",
+      "officialUrl": "https://www.simyo.es/",
+      "checkUrl": "https://www.simyo.es/",
+      "legitimacyNote": "Modularer Tarif-Baukasten im MasOrange-Netz"
+    },
+    {
+      "id": "orange_es",
+      "name": "Orange / MasOrange",
+      "corporateOwner": "MasOrange S.L.",
+      "providerType": "MNO (Spain)",
+      "networkId": "masorange",
+      "networkName": "MasOrange 5G",
+      "officialUrl": "https://www.orange.es/",
+      "checkUrl": "https://www.orange.es/",
+      "legitimacyNote": "Spaniens größter Mobilfunkkonzern"
+    },
+    {
+      "id": "vodafone_es",
+      "name": "Vodafone ES",
+      "corporateOwner": "Zegona / Vodafone España",
+      "providerType": "MNO (Spain)",
+      "networkId": "vodafone_es",
+      "networkName": "Vodafone ES 5G",
+      "officialUrl": "https://www.vodafone.es/",
+      "checkUrl": "https://www.vodafone.es/",
+      "legitimacyNote": "Großer spanischer Netzbetreiber"
+    },
+    {
+      "id": "lowi",
+      "name": "Lowi",
+      "corporateOwner": "Vodafone España",
+      "providerType": "Flanker Brand (Vodafone)",
+      "networkId": "vodafone_es",
+      "networkName": "Vodafone ES 5G",
+      "officialUrl": "https://www.lowi.es/",
+      "checkUrl": "https://www.lowi.es/",
+      "legitimacyNote": "Günstige Vodafone-Zweitmarke mit Datenmitnahme"
+    },
+    {
+      "id": "pepephone",
+      "name": "Pepephone",
+      "corporateOwner": "MasOrange",
+      "providerType": "MVNO (MasOrange)",
+      "networkId": "masorange",
+      "networkName": "MasOrange 5G",
+      "officialUrl": "https://www.pepephone.com/",
+      "checkUrl": "https://www.pepephone.com/",
+      "legitimacyNote": "Beliebter spanischer Fair-Tarif-MVNO"
+    },
+    {
+      "id": "finetwork",
+      "name": "Finetwork",
+      "corporateOwner": "Wewi Mobile S.L.",
+      "providerType": "MVNO (Vodafone)",
+      "networkId": "vodafone_es",
+      "networkName": "Vodafone ES 5G",
+      "officialUrl": "https://www.finetwork.com/",
+      "checkUrl": "https://www.finetwork.com/",
+      "legitimacyNote": "Unabhängiger spanischer 5G-MVNO"
+    },
+    {
+      "id": "ubigi",
+      "name": "Ubigi",
+      "corporateOwner": "Transatel (NTT Group)",
+      "providerType": "Travel eSIM (Tier-1)",
+      "networkId": "travel",
+      "networkName": "Tier-1 Roaming 5G",
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "checkUrl": "https://cellulardata.ubigi.com/",
+      "legitimacyNote": "Global NTT/Transatel Tier-1 eSIM carrier"
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "corporateOwner": "Airgsm Pte. Ltd.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.airalo.com/",
+      "checkUrl": "https://www.airalo.com/",
+      "legitimacyNote": "World's largest eSIM store covering 200+ destinations"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "corporateOwner": "Nord Security (NordVPN)",
+      "providerType": "Travel eSIM (Privacy)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://saily.com/",
+      "checkUrl": "https://saily.com/",
+      "legitimacyNote": "NordVPN-backed travel eSIM with ad-blocker & web protection"
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "corporateOwner": "Holafly Limited",
+      "providerType": "Travel eSIM (Unlimited)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://esim.holafly.com/",
+      "checkUrl": "https://esim.holafly.com/",
+      "legitimacyNote": "Unlimited daily travel eSIM specialist (200+ destinations)"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad eSIM",
+      "corporateOwner": "LotusFlare, Inc.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.getnomad.app/",
+      "checkUrl": "https://www.getnomad.app/",
+      "legitimacyNote": "LotusFlare travel eSIM with flexible data packs"
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "corporateOwner": "Circles.Life",
+      "providerType": "Travel eSIM (Perks)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.jetpacglobal.com/",
+      "checkUrl": "https://www.jetpacglobal.com/",
+      "legitimacyNote": "Circles.Life travel eSIM with SmartDelay airport lounge perks"
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "corporateOwner": "Roamless Inc.",
+      "providerType": "Travel eSIM (PAYG)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://roamless.com/",
+      "checkUrl": "https://roamless.com/",
+      "legitimacyNote": "Non-expiring PAYG global eSIM for 200+ countries"
+    }
+  ],
+  "plans": [
+    {
+      "id": "es-sim-digi-50",
+      "providerId": "digi_es",
+      "category": "sim_only",
+      "planName": "DIGI IlimiTODO / 50 GB 5G (Movistar)",
+      "networkId": "movistar",
+      "networkPriority": "Movistar 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 7.0,
+      "billingCycleLabel": "7,00 € / Monat",
+      "billingCycleDays": 30,
+      "dataGb": 50,
+      "dataLabel": "50 GB 5G (+Rollover)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Sin Permanencia",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.digimobil.es/",
+      "highlights": [
+        "50 GB 5G im Movistar-Netz für nur 7 €/Monat!",
+        "Ungenutzte GB werden mitgenommen · keine Bindung"
+      ],
+      "caveats": [
+        "NIE/Ausweis nötig"
+      ]
+    },
+    {
+      "id": "es-sim-lowi-50",
+      "providerId": "lowi",
+      "category": "sim_only",
+      "planName": "Lowi 50 GB 5G (Vodafone)",
+      "networkId": "vodafone_es",
+      "networkPriority": "Vodafone ES 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 10.0,
+      "billingCycleLabel": "10,00 € / Monat",
+      "billingCycleDays": 30,
+      "dataGb": 50,
+      "dataLabel": "50 GB 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Sin Permanencia",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.lowi.es/",
+      "highlights": [
+        "50 GB Vodafone 5G + Datenmitnahme"
+      ],
+      "caveats": [
+        "Digi günstiger"
+      ]
+    },
+    {
+      "id": "es-phone-vodafone-s25",
+      "providerId": "vodafone_es",
+      "category": "sim_phone",
+      "planName": "Vodafone ES Unlimited 5G + Galaxy S25",
+      "networkId": "vodafone_es",
+      "networkPriority": "Vodafone ES 5G",
+      "roamingInfo": "EU + UK + USA Roaming!",
+      "monthlyPrice": 42.0,
+      "billingCycleLabel": "42,00 € / Mon. (24M)",
+      "billingCycleDays": 30,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G",
+      "isUnlimited": true,
+      "maxSpeedMbps": 500,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 24,
+      "contractLabel": "24 Monate",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.vodafone.es/",
+      "highlights": [
+        "Inkl. USA- & UK-Roaming + Galaxy S25 für 0 € Anzahlung"
+      ],
+      "caveats": [
+        "24M Bindung"
+      ],
+      "phoneModel": "Samsung Galaxy S25 (128 GB)",
+      "phoneBrand": "Samsung",
+      "phoneRetailValue": 649.0,
+      "upfrontDevicePrice": 0.0,
+      "bundleTermMonths": 24,
+      "bundlePromoNote": "Effektiv 14,96 €/Mon. inkl. Unlimited 5G + USA-Roaming!"
+    },
+    {
+      "id": "es-prep-digi-25",
+      "providerId": "digi_es",
+      "category": "prepaid",
+      "planName": "DIGI Prepago 50 GB 5G (Movistar)",
+      "networkId": "movistar",
+      "networkPriority": "Movistar 5G Prepaid",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 10.0,
+      "billingCycleLabel": "10,00 € / 28 Tage",
+      "billingCycleDays": 30,
+      "dataGb": 50,
+      "dataLabel": "50 GB 5G Prepago",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Prepago (Prepaid)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.digimobil.es/",
+      "highlights": [
+        "50 GB 5G als Prepaid ohne Bankkonto-Zwang!"
+      ],
+      "caveats": [
+        "Pass/NIE zur Aktivierung"
+      ]
+    },
+    {
+      "id": "es-prep-simyo-50",
+      "providerId": "simyo_es",
+      "category": "prepaid",
+      "planName": "Simyo Prepago 50 GB (MasOrange)",
+      "networkId": "masorange",
+      "networkPriority": "MasOrange 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 7.5,
+      "billingCycleLabel": "7,50 € / 30 Tage",
+      "billingCycleDays": 30,
+      "dataGb": 50,
+      "dataLabel": "50 GB 5G Prepago",
+      "isUnlimited": false,
+      "maxSpeedMbps": 200,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Prepago (Prepaid)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.simyo.es/",
+      "highlights": [
+        "50 GB Prepaid für nur 7,50 € · Daten 3 Monate übertragbar!"
+      ],
+      "caveats": [
+        "Pass/NIE nötig"
+      ]
+    },
+    {
+      "id": "es-tr-ubigi",
+      "providerId": "ubigi",
+      "category": "travel_esim",
+      "planName": "Ubigi USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Tier-1 NTT 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 14.72,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "highlights": [
+        "Top price/GB ratio on Tier-1 5G networks",
+        "Reusable eSIM profile · unlimited hotspot"
+      ],
+      "caveats": [
+        "Data-only eSIM (use VoIP/WhatsApp for calls)"
+      ]
+    },
+    {
+      "id": "es-tr-roamless",
+      "providerId": "roamless",
+      "category": "travel_esim",
+      "planName": "Roamless USA / Global 10 GB PAYG",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "200+ Countries · Never Expires",
+      "travelDestination": "200+ Countries",
+      "monthlyPrice": 17.94,
+      "billingCycleLabel": "PAYG · Never Expires",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB PAYG (No Expiry)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (PAYG)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://roamless.com/",
+      "highlights": [
+        "Balance never expires across trips",
+        "Single global eSIM for 200+ countries"
+      ],
+      "caveats": [
+        "Pay-per-GB credit model"
+      ]
+    },
+    {
+      "id": "es-tr-saily",
+      "providerId": "saily",
+      "category": "travel_esim",
+      "planName": "Saily USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G + Nord",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 22.99,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G + Adblocker",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://saily.com/",
+      "highlights": [
+        "Built-in Nord Security adblocker saves ~20% data"
+      ],
+      "caveats": [
+        "Data-only eSIM"
+      ]
+    },
+    {
+      "id": "es-tr-airalo",
+      "providerId": "airalo",
+      "category": "travel_esim",
+      "planName": "Airalo USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 25.76,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.airalo.com/",
+      "highlights": [
+        "200+ destinations · Airmoney loyalty cashback"
+      ],
+      "caveats": [
+        "Higher price/GB than Ubigi"
+      ]
+    },
+    {
+      "id": "es-tr-holafly",
+      "providerId": "holafly",
+      "category": "travel_esim",
+      "planName": "Holafly USA / Global Unlimited (15d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G Unlimited",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 45.99,
+      "billingCycleLabel": "One-time · 15 Days Unlimited",
+      "billingCycleDays": 15,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G (15 Days)",
+      "isUnlimited": true,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (15d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://esim.holafly.com/",
+      "highlights": [
+        "Unlimited travel data without counting GBs"
+      ],
+      "caveats": [
+        "Hotspot limited to 1 GB/day"
+      ]
+    }
+  ]
+}

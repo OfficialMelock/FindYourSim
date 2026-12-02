@@ -1,0 +1,530 @@
+{
+  "code": "NL",
+  "name": "Niederlande",
+  "nativeName": "Nederland (NL)",
+  "continent": "Europa",
+  "currencySymbol": "€",
+  "currencyCode": "EUR",
+  "regulator": "ACM (Autoriteit Consument & Markt)",
+  "coverageMapName": "Antennebureau / ACM Dekkingskaart (NL)",
+  "coverageMapUrl": "https://www.antennebureau.nl/",
+  "coverageNote": "Die Niederlande haben eines der schnellsten 5G-Netze Europas (KPN, Odido, Vodafone). Simyo (KPN) und Lebara NL dominieren bei Preis-Leistung.",
+  "travelTargetLabel": "Travel eSIM (USA / Global)",
+  "lastCatalogAudit": "2026-12-01",
+  "networks": [
+    {
+      "id": "kpn",
+      "name": "KPN 5G",
+      "shortName": "KPN",
+      "color": "#00C300",
+      "qualityScore": 98,
+      "priorityInfo": "KPN (#1 Netz NL)",
+      "description": "Bestes niederländisches Netz (Host für Simyo & Youfone)"
+    },
+    {
+      "id": "odido",
+      "name": "Odido 5G",
+      "shortName": "Odido",
+      "color": "#FF2E63",
+      "qualityScore": 96,
+      "priorityInfo": "Odido (ex T-Mobile NL) 5G",
+      "description": "Extrem schnelles 5G-Netz (Host für Ben & Simpel)"
+    },
+    {
+      "id": "vodafone_nl",
+      "name": "Vodafone NL 5G",
+      "shortName": "Vodafone NL",
+      "color": "#E60000",
+      "qualityScore": 94,
+      "priorityInfo": "VodafoneZiggo 5G",
+      "description": "Starkes 5G-Netz (Host für Hollandsnieuwe)"
+    },
+    {
+      "id": "travel",
+      "name": "Reise-eSIM (Multi-Carrier 5G)",
+      "shortName": "Travel eSIM",
+      "color": "#06B6D4",
+      "qualityScore": 90,
+      "priorityInfo": "Tier-1 Local 5G Roaming",
+      "description": "Instant digital travel eSIMs for international trips"
+    }
+  ],
+  "liveFeeds": [
+    {
+      "name": "teltarif.de Mobilfunk",
+      "url": "https://www.teltarif.de/feed/news/20.rss2",
+      "siteUrl": "https://www.teltarif.de/"
+    }
+  ],
+  "providers": [
+    {
+      "id": "kpn",
+      "name": "KPN",
+      "corporateOwner": "Koninklijke KPN N.V.",
+      "providerType": "MNO (NL #1)",
+      "networkId": "kpn",
+      "networkName": "KPN 5G",
+      "officialUrl": "https://www.kpn.com/",
+      "checkUrl": "https://www.kpn.com/",
+      "legitimacyNote": "Niederländischer #1 Netzbetreiber"
+    },
+    {
+      "id": "odido",
+      "name": "Odido",
+      "corporateOwner": "Odido Netherlands B.V.",
+      "providerType": "MNO (NL)",
+      "networkId": "odido",
+      "networkName": "Odido 5G",
+      "officialUrl": "https://www.odido.nl/",
+      "checkUrl": "https://www.odido.nl/",
+      "legitimacyNote": "Ehemals T-Mobile NL / Tele2 — Top 5G Speed"
+    },
+    {
+      "id": "vodafone_nl",
+      "name": "Vodafone NL",
+      "corporateOwner": "VodafoneZiggo",
+      "providerType": "MNO (NL)",
+      "networkId": "vodafone_nl",
+      "networkName": "Vodafone NL 5G",
+      "officialUrl": "https://www.vodafone.nl/",
+      "checkUrl": "https://www.vodafone.nl/",
+      "legitimacyNote": "Niederländischer Premium-Netzbetreiber"
+    },
+    {
+      "id": "simyo_nl",
+      "name": "Simyo NL",
+      "corporateOwner": "KPN B.V.",
+      "providerType": "Flanker Brand (KPN)",
+      "networkId": "kpn",
+      "networkName": "KPN 5G",
+      "officialUrl": "https://www.simyo.nl/",
+      "checkUrl": "https://www.simyo.nl/",
+      "legitimacyNote": "Mehrfacher Testsieger NL im KPN 5G-Netz"
+    },
+    {
+      "id": "ben_nl",
+      "name": "Ben",
+      "corporateOwner": "Odido Netherlands B.V.",
+      "providerType": "Flanker Brand (Odido)",
+      "networkId": "odido",
+      "networkName": "Odido 5G",
+      "officialUrl": "https://www.ben.nl/",
+      "checkUrl": "https://www.ben.nl/",
+      "legitimacyNote": "Günstige Odido-Zweitmarke"
+    },
+    {
+      "id": "youfone",
+      "name": "Youfone",
+      "corporateOwner": "KPN / Youfone B.V.",
+      "providerType": "MVNO (KPN)",
+      "networkId": "kpn",
+      "networkName": "KPN 5G",
+      "officialUrl": "https://www.youfone.nl/",
+      "checkUrl": "https://www.youfone.nl/",
+      "legitimacyNote": "Preisbrecher im KPN 5G-Netz"
+    },
+    {
+      "id": "lebara_nl",
+      "name": "Lebara NL",
+      "corporateOwner": "Lebara Netherlands",
+      "providerType": "MVNO (KPN)",
+      "networkId": "kpn",
+      "networkName": "KPN 5G",
+      "officialUrl": "https://www.lebara.nl/",
+      "checkUrl": "https://www.lebara.nl/",
+      "legitimacyNote": "Sehr günstige SIM-Only & Prepaid im KPN-Netz"
+    },
+    {
+      "id": "simpel",
+      "name": "Simpel",
+      "corporateOwner": "Odido Netherlands B.V.",
+      "providerType": "Budget Brand (Odido)",
+      "networkId": "odido",
+      "networkName": "Odido 5G",
+      "officialUrl": "https://www.simpel.nl/",
+      "checkUrl": "https://www.simpel.nl/",
+      "legitimacyNote": "Extrem günstige Odido-Tarife"
+    },
+    {
+      "id": "ubigi",
+      "name": "Ubigi",
+      "corporateOwner": "Transatel (NTT Group)",
+      "providerType": "Travel eSIM (Tier-1)",
+      "networkId": "travel",
+      "networkName": "Tier-1 Roaming 5G",
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "checkUrl": "https://cellulardata.ubigi.com/",
+      "legitimacyNote": "Global NTT/Transatel Tier-1 eSIM carrier"
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "corporateOwner": "Airgsm Pte. Ltd.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.airalo.com/",
+      "checkUrl": "https://www.airalo.com/",
+      "legitimacyNote": "World's largest eSIM store covering 200+ destinations"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "corporateOwner": "Nord Security (NordVPN)",
+      "providerType": "Travel eSIM (Privacy)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://saily.com/",
+      "checkUrl": "https://saily.com/",
+      "legitimacyNote": "NordVPN-backed travel eSIM with ad-blocker & web protection"
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "corporateOwner": "Holafly Limited",
+      "providerType": "Travel eSIM (Unlimited)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://esim.holafly.com/",
+      "checkUrl": "https://esim.holafly.com/",
+      "legitimacyNote": "Unlimited daily travel eSIM specialist (200+ destinations)"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad eSIM",
+      "corporateOwner": "LotusFlare, Inc.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.getnomad.app/",
+      "checkUrl": "https://www.getnomad.app/",
+      "legitimacyNote": "LotusFlare travel eSIM with flexible data packs"
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "corporateOwner": "Circles.Life",
+      "providerType": "Travel eSIM (Perks)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.jetpacglobal.com/",
+      "checkUrl": "https://www.jetpacglobal.com/",
+      "legitimacyNote": "Circles.Life travel eSIM with SmartDelay airport lounge perks"
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "corporateOwner": "Roamless Inc.",
+      "providerType": "Travel eSIM (PAYG)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://roamless.com/",
+      "checkUrl": "https://roamless.com/",
+      "legitimacyNote": "Non-expiring PAYG global eSIM for 200+ countries"
+    }
+  ],
+  "plans": [
+    {
+      "id": "nl-sim-simyo-20",
+      "providerId": "simyo_nl",
+      "category": "sim_only",
+      "planName": "Simyo 20 GB 5G (KPN #1 Netz)",
+      "networkId": "kpn",
+      "networkPriority": "KPN 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 10.0,
+      "billingCycleLabel": "10,00 € / Monat",
+      "billingCycleDays": 30,
+      "dataGb": 20,
+      "dataLabel": "20 GB KPN 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 12,
+      "contractLabel": "12 Monate (Flex +2 €)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.simyo.nl/",
+      "highlights": [
+        "Bestbewerteter NL-Anbieter im KPN 5G-Netz",
+        "0 € Anschlussgebühr · eSIM sofort"
+      ],
+      "caveats": [
+        "Unbegrenzt-Option nur bei KPN/Odido"
+      ]
+    },
+    {
+      "id": "nl-sim-lebara-20",
+      "providerId": "lebara_nl",
+      "category": "sim_only",
+      "planName": "Lebara NL 20 GB 5G (KPN)",
+      "networkId": "kpn",
+      "networkPriority": "KPN 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 8.0,
+      "billingCycleLabel": "8,00 € / Monat",
+      "billingCycleDays": 30,
+      "dataGb": 20,
+      "dataLabel": "20 GB KPN 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 150,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Monatlich kündbar",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.lebara.nl/",
+      "highlights": [
+        "20 GB KPN 5G für nur 8 €/Mon. monatlich kündbar!"
+      ],
+      "caveats": [
+        "150 Mbit/s Cap"
+      ]
+    },
+    {
+      "id": "nl-phone-odido-iphone17",
+      "providerId": "odido",
+      "category": "sim_phone",
+      "planName": "Odido Unlimited 5G + iPhone 17",
+      "networkId": "odido",
+      "networkPriority": "Odido 5G",
+      "roamingInfo": "EU + USA/CH Option",
+      "monthlyPrice": 49.0,
+      "billingCycleLabel": "49,00 € / Mon. (24M)",
+      "billingCycleDays": 30,
+      "dataGb": -1,
+      "dataLabel": "Unlimited Odido 5G",
+      "isUnlimited": true,
+      "maxSpeedMbps": 400,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 24,
+      "contractLabel": "24 Monate",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.odido.nl/",
+      "highlights": [
+        "iPhone 17 (256 GB) für 0 € Anzahlung + Unlimited 5G"
+      ],
+      "caveats": [
+        "24M Bindung"
+      ],
+      "phoneModel": "Apple iPhone 17 (256 GB)",
+      "phoneBrand": "Apple",
+      "phoneRetailValue": 949.0,
+      "upfrontDevicePrice": 0.0,
+      "bundleTermMonths": 24,
+      "bundlePromoNote": "Effektiv 9,46 €/Mon. für Unlimited Odido 5G!"
+    },
+    {
+      "id": "nl-prep-simyo-prep",
+      "providerId": "simyo_nl",
+      "category": "prepaid",
+      "planName": "Simyo Prepaid 10 GB Bundel (KPN 5G)",
+      "networkId": "kpn",
+      "networkPriority": "KPN 5G Prepaid",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 10.0,
+      "billingCycleLabel": "10,00 € / 30 Tage",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB KPN 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 150,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Prepaid",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.simyo.nl/",
+      "highlights": [
+        "KPN 5G ohne Abo & ohne BKR-Prüfung"
+      ],
+      "caveats": [
+        "Minuten separat"
+      ]
+    },
+    {
+      "id": "nl-tr-ubigi",
+      "providerId": "ubigi",
+      "category": "travel_esim",
+      "planName": "Ubigi USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Tier-1 NTT 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 14.72,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "highlights": [
+        "Top price/GB ratio on Tier-1 5G networks",
+        "Reusable eSIM profile · unlimited hotspot"
+      ],
+      "caveats": [
+        "Data-only eSIM (use VoIP/WhatsApp for calls)"
+      ]
+    },
+    {
+      "id": "nl-tr-roamless",
+      "providerId": "roamless",
+      "category": "travel_esim",
+      "planName": "Roamless USA / Global 10 GB PAYG",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "200+ Countries · Never Expires",
+      "travelDestination": "200+ Countries",
+      "monthlyPrice": 17.94,
+      "billingCycleLabel": "PAYG · Never Expires",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB PAYG (No Expiry)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (PAYG)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://roamless.com/",
+      "highlights": [
+        "Balance never expires across trips",
+        "Single global eSIM for 200+ countries"
+      ],
+      "caveats": [
+        "Pay-per-GB credit model"
+      ]
+    },
+    {
+      "id": "nl-tr-saily",
+      "providerId": "saily",
+      "category": "travel_esim",
+      "planName": "Saily USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G + Nord",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 22.99,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G + Adblocker",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://saily.com/",
+      "highlights": [
+        "Built-in Nord Security adblocker saves ~20% data"
+      ],
+      "caveats": [
+        "Data-only eSIM"
+      ]
+    },
+    {
+      "id": "nl-tr-airalo",
+      "providerId": "airalo",
+      "category": "travel_esim",
+      "planName": "Airalo USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 25.76,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.airalo.com/",
+      "highlights": [
+        "200+ destinations · Airmoney loyalty cashback"
+      ],
+      "caveats": [
+        "Higher price/GB than Ubigi"
+      ]
+    },
+    {
+      "id": "nl-tr-holafly",
+      "providerId": "holafly",
+      "category": "travel_esim",
+      "planName": "Holafly USA / Global Unlimited (15d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G Unlimited",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 45.99,
+      "billingCycleLabel": "One-time · 15 Days Unlimited",
+      "billingCycleDays": 15,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G (15 Days)",
+      "isUnlimited": true,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (15d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://esim.holafly.com/",
+      "highlights": [
+        "Unlimited travel data without counting GBs"
+      ],
+      "caveats": [
+        "Hotspot limited to 1 GB/day"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "code": "BE",
+  "name": "Belgien",
+  "nativeName": "België / Belgique (BE)",
+  "continent": "Europa",
+  "currencySymbol": "€",
+  "currencyCode": "EUR",
+  "regulator": "BIPT / IBPT (Belgium)",
+  "coverageMapName": "BIPT Atlas Mobile Coverage (BE)",
+  "coverageMapUrl": "https://www.bipt-data.be/",
+  "coverageNote": "Mit DIGI Belgium, hey! (Orange) und Mobile Vikings (Proximus) sind die Mobilfunkpreise in Belgien massiv gefallen.",
+  "travelTargetLabel": "Travel eSIM (USA / Global)",
+  "lastCatalogAudit": "2026-12-01",
+  "networks": [
+    {
+      "id": "proximus",
+      "name": "Proximus 5G",
+      "shortName": "Proximus",
+      "color": "#5C2D91",
+      "qualityScore": 96,
+      "priorityInfo": "Proximus (#1 Netz BE)",
+      "description": "Stärkstes belgisches Netz (Host für Mobile Vikings & Scarlet)"
+    },
+    {
+      "id": "orange_be",
+      "name": "Orange BE 5G",
+      "shortName": "Orange BE",
+      "color": "#FF7900",
+      "qualityScore": 94,
+      "priorityInfo": "Orange BE & hey! 5G",
+      "description": "Sehr starkes 5G-Netz in Belgien"
+    },
+    {
+      "id": "base_be",
+      "name": "BASE / Telenet 5G",
+      "shortName": "BASE",
+      "color": "#00843D",
+      "qualityScore": 91,
+      "priorityInfo": "Telenet/BASE 5G",
+      "description": "3. belgischer Netzbetreiber"
+    },
+    {
+      "id": "digi_be",
+      "name": "DIGI Belgium (+Proximus)",
+      "shortName": "DIGI BE",
+      "color": "#0056B3",
+      "qualityScore": 90,
+      "priorityInfo": "4. MNO mit Proximus-Roaming",
+      "description": "Neuer Preisbrecher in Belgien"
+    },
+    {
+      "id": "travel",
+      "name": "Reise-eSIM (Multi-Carrier 5G)",
+      "shortName": "Travel eSIM",
+      "color": "#06B6D4",
+      "qualityScore": 90,
+      "priorityInfo": "Tier-1 Local 5G Roaming",
+      "description": "Instant digital travel eSIMs for international trips"
+    }
+  ],
+  "liveFeeds": [
+    {
+      "name": "teltarif.de Mobilfunk",
+      "url": "https://www.teltarif.de/feed/news/20.rss2",
+      "siteUrl": "https://www.teltarif.de/"
+    }
+  ],
+  "providers": [
+    {
+      "id": "proximus",
+      "name": "Proximus",
+      "corporateOwner": "Proximus PLC",
+      "providerType": "MNO (BE #1)",
+      "networkId": "proximus",
+      "networkName": "Proximus 5G",
+      "officialUrl": "https://www.proximus.be/",
+      "checkUrl": "https://www.proximus.be/",
+      "legitimacyNote": "Belgiens größter Netzbetreiber"
+    },
+    {
+      "id": "mobilevikings",
+      "name": "Mobile Vikings",
+      "corporateOwner": "Proximus PLC",
+      "providerType": "Flanker Brand (Proximus)",
+      "networkId": "proximus",
+      "networkName": "Proximus 5G",
+      "officialUrl": "https://mobilevikings.be/",
+      "checkUrl": "https://mobilevikings.be/",
+      "legitimacyNote": "Kult-Anbieter in Belgien im Proximus 5G-Netz"
+    },
+    {
+      "id": "hey_be",
+      "name": "hey! telecom",
+      "corporateOwner": "Orange Belgium S.A.",
+      "providerType": "Flanker Brand (Orange)",
+      "networkId": "orange_be",
+      "networkName": "Orange BE 5G",
+      "officialUrl": "https://www.heytelecom.be/",
+      "checkUrl": "https://www.heytelecom.be/",
+      "legitimacyNote": "Digitale Discount-Marke von Orange Belgium"
+    },
+    {
+      "id": "orange_be",
+      "name": "Orange Belgium",
+      "corporateOwner": "Orange Belgium S.A.",
+      "providerType": "MNO (BE)",
+      "networkId": "orange_be",
+      "networkName": "Orange BE 5G",
+      "officialUrl": "https://www.orange.be/",
+      "checkUrl": "https://www.orange.be/",
+      "legitimacyNote": "Großer belgischer Netzbetreiber"
+    },
+    {
+      "id": "base_be",
+      "name": "BASE",
+      "corporateOwner": "Telenet Group",
+      "providerType": "MNO (BE)",
+      "networkId": "base_be",
+      "networkName": "BASE / Telenet 5G",
+      "officialUrl": "https://www.base.be/",
+      "checkUrl": "https://www.base.be/",
+      "legitimacyNote": "Telenet/BASE Mobilfunknetz"
+    },
+    {
+      "id": "digi_be",
+      "name": "DIGI Belgium",
+      "corporateOwner": "DIGI Communications Belgium",
+      "providerType": "4th MNO (BE)",
+      "networkId": "digi_be",
+      "networkName": "DIGI Belgium",
+      "officialUrl": "https://www.digi-belgium.be/",
+      "checkUrl": "https://www.digi-belgium.be/",
+      "legitimacyNote": "4. belgischer Netzbetreiber — Kampfpreise ab 5 €"
+    },
+    {
+      "id": "scarlet",
+      "name": "Scarlet",
+      "corporateOwner": "Proximus PLC",
+      "providerType": "Budget Brand (Proximus)",
+      "networkId": "proximus",
+      "networkName": "Proximus 5G",
+      "officialUrl": "https://www.scarlet.be/",
+      "checkUrl": "https://www.scarlet.be/",
+      "legitimacyNote": "Günstige Proximus-Budgetmarke"
+    },
+    {
+      "id": "ubigi",
+      "name": "Ubigi",
+      "corporateOwner": "Transatel (NTT Group)",
+      "providerType": "Travel eSIM (Tier-1)",
+      "networkId": "travel",
+      "networkName": "Tier-1 Roaming 5G",
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "checkUrl": "https://cellulardata.ubigi.com/",
+      "legitimacyNote": "Global NTT/Transatel Tier-1 eSIM carrier"
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "corporateOwner": "Airgsm Pte. Ltd.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.airalo.com/",
+      "checkUrl": "https://www.airalo.com/",
+      "legitimacyNote": "World's largest eSIM store covering 200+ destinations"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "corporateOwner": "Nord Security (NordVPN)",
+      "providerType": "Travel eSIM (Privacy)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://saily.com/",
+      "checkUrl": "https://saily.com/",
+      "legitimacyNote": "NordVPN-backed travel eSIM with ad-blocker & web protection"
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "corporateOwner": "Holafly Limited",
+      "providerType": "Travel eSIM (Unlimited)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://esim.holafly.com/",
+      "checkUrl": "https://esim.holafly.com/",
+      "legitimacyNote": "Unlimited daily travel eSIM specialist (200+ destinations)"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad eSIM",
+      "corporateOwner": "LotusFlare, Inc.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.getnomad.app/",
+      "checkUrl": "https://www.getnomad.app/",
+      "legitimacyNote": "LotusFlare travel eSIM with flexible data packs"
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "corporateOwner": "Circles.Life",
+      "providerType": "Travel eSIM (Perks)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.jetpacglobal.com/",
+      "checkUrl": "https://www.jetpacglobal.com/",
+      "legitimacyNote": "Circles.Life travel eSIM with SmartDelay airport lounge perks"
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "corporateOwner": "Roamless Inc.",
+      "providerType": "Travel eSIM (PAYG)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://roamless.com/",
+      "checkUrl": "https://roamless.com/",
+      "legitimacyNote": "Non-expiring PAYG global eSIM for 200+ countries"
+    }
+  ],
+  "plans": [
+    {
+      "id": "be-sim-digi-15",
+      "providerId": "digi_be",
+      "category": "sim_only",
+      "planName": "DIGI Mobile 15 GB (5 €/Mon. Dauerpreis)",
+      "networkId": "digi_be",
+      "networkPriority": "DIGI + Proximus Roaming",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 5.0,
+      "billingCycleLabel": "5,00 € / Monat",
+      "billingCycleDays": 30,
+      "dataGb": 15,
+      "dataLabel": "15 GB + Allnet-Flat",
+      "isUnlimited": false,
+      "maxSpeedMbps": 200,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Ohne Bindung",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.digi-belgium.be/",
+      "highlights": [
+        "Unschlagbare 5 €/Monat in Belgien inkl. Proximus-Netz!"
+      ],
+      "caveats": [
+        "Neues Netz noch im 5G-Ausbau"
+      ]
+    },
+    {
+      "id": "be-sim-hey-50",
+      "providerId": "hey_be",
+      "category": "sim_only",
+      "planName": "hey! Mobile M (50 GB Orange 5G)",
+      "networkId": "orange_be",
+      "networkPriority": "Orange BE 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 9.0,
+      "billingCycleLabel": "9,00 € / Monat",
+      "billingCycleDays": 30,
+      "dataGb": 50,
+      "dataLabel": "50 GB 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Ohne Bindung",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.heytelecom.be/",
+      "highlights": [
+        "50 GB im starken Orange BE 5G-Netz für 9 €!"
+      ],
+      "caveats": [
+        "Reiner Online-Support"
+      ]
+    },
+    {
+      "id": "be-phone-proximus-iphone17",
+      "providerId": "proximus",
+      "category": "sim_phone",
+      "planName": "Proximus Mobile Smart + iPhone 17",
+      "networkId": "proximus",
+      "networkPriority": "Proximus 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 52.0,
+      "billingCycleLabel": "52,00 € / Mon. (24M)",
+      "billingCycleDays": 30,
+      "dataGb": 100,
+      "dataLabel": "100 GB Proximus 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 400,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 24,
+      "contractLabel": "24 Monate",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.proximus.be/",
+      "highlights": [
+        "iPhone 17 (256 GB) für 9 € Zuzahlung im #1 Proximus-Netz"
+      ],
+      "caveats": [
+        "24M Laufzeit"
+      ],
+      "phoneModel": "Apple iPhone 17 (256 GB)",
+      "phoneBrand": "Apple",
+      "phoneRetailValue": 949.0,
+      "upfrontDevicePrice": 9.0,
+      "bundleTermMonths": 24,
+      "bundlePromoNote": "Effektiv 12,83 €/Mon. für 100 GB Proximus 5G!"
+    },
+    {
+      "id": "be-prep-vikings-15",
+      "providerId": "mobilevikings",
+      "category": "prepaid",
+      "planName": "Mobile Vikings Prepaid 15 € (Proximus 5G)",
+      "networkId": "proximus",
+      "networkPriority": "Proximus 5G Prepaid",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 15.0,
+      "billingCycleLabel": "15,00 € / 30 Tage",
+      "billingCycleDays": 30,
+      "dataGb": 12,
+      "dataLabel": "12 GB 5G + 15 € Guthaben",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Prepaid",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://mobilevikings.be/",
+      "highlights": [
+        "Proximus 5G Prepaid + Viking-Punkte Cashback"
+      ],
+      "caveats": [
+        "eID-Registrierung Pflicht in Belgien"
+      ]
+    },
+    {
+      "id": "be-tr-ubigi",
+      "providerId": "ubigi",
+      "category": "travel_esim",
+      "planName": "Ubigi USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Tier-1 NTT 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 14.72,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "highlights": [
+        "Top price/GB ratio on Tier-1 5G networks",
+        "Reusable eSIM profile · unlimited hotspot"
+      ],
+      "caveats": [
+        "Data-only eSIM (use VoIP/WhatsApp for calls)"
+      ]
+    },
+    {
+      "id": "be-tr-roamless",
+      "providerId": "roamless",
+      "category": "travel_esim",
+      "planName": "Roamless USA / Global 10 GB PAYG",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "200+ Countries · Never Expires",
+      "travelDestination": "200+ Countries",
+      "monthlyPrice": 17.94,
+      "billingCycleLabel": "PAYG · Never Expires",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB PAYG (No Expiry)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (PAYG)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://roamless.com/",
+      "highlights": [
+        "Balance never expires across trips",
+        "Single global eSIM for 200+ countries"
+      ],
+      "caveats": [
+        "Pay-per-GB credit model"
+      ]
+    },
+    {
+      "id": "be-tr-saily",
+      "providerId": "saily",
+      "category": "travel_esim",
+      "planName": "Saily USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G + Nord",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 22.99,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G + Adblocker",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://saily.com/",
+      "highlights": [
+        "Built-in Nord Security adblocker saves ~20% data"
+      ],
+      "caveats": [
+        "Data-only eSIM"
+      ]
+    },
+    {
+      "id": "be-tr-airalo",
+      "providerId": "airalo",
+      "category": "travel_esim",
+      "planName": "Airalo USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 25.76,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.airalo.com/",
+      "highlights": [
+        "200+ destinations · Airmoney loyalty cashback"
+      ],
+      "caveats": [
+        "Higher price/GB than Ubigi"
+      ]
+    },
+    {
+      "id": "be-tr-holafly",
+      "providerId": "holafly",
+      "category": "travel_esim",
+      "planName": "Holafly USA / Global Unlimited (15d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G Unlimited",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 45.99,
+      "billingCycleLabel": "One-time · 15 Days Unlimited",
+      "billingCycleDays": 15,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G (15 Days)",
+      "isUnlimited": true,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (15d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://esim.holafly.com/",
+      "highlights": [
+        "Unlimited travel data without counting GBs"
+      ],
+      "caveats": [
+        "Hotspot limited to 1 GB/day"
+      ]
+    }
+  ]
+}

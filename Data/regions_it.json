@@ -1,0 +1,550 @@
+{
+  "code": "IT",
+  "name": "Italien",
+  "nativeName": "Italia (IT)",
+  "continent": "Europa",
+  "currencySymbol": "€",
+  "currencyCode": "EUR",
+  "regulator": "AGCOM (Italia)",
+  "coverageMapName": "AGCOM Broadband & Mobile Map (Italia)",
+  "coverageMapUrl": "https://maps.agcom.it/",
+  "coverageNote": "Italien zählt zu den weltweit günstigsten 5G-Märkten: 150–200 GB 5G kosten bei Iliad, ho. Mobile und Very Mobile unter 10 €/Monat.",
+  "travelTargetLabel": "Travel eSIM (USA / Global)",
+  "lastCatalogAudit": "2026-12-01",
+  "networks": [
+    {
+      "id": "vodafone_it",
+      "name": "Vodafone IT / Fastweb 5G",
+      "shortName": "Vodafone IT",
+      "color": "#E60000",
+      "qualityScore": 96,
+      "priorityInfo": "Top-5G-Netz (Fastweb+Vodafone IT)",
+      "description": "Stärkstes 5G-Netz in Italien"
+    },
+    {
+      "id": "tim",
+      "name": "TIM 5G",
+      "shortName": "TIM",
+      "color": "#004691",
+      "qualityScore": 94,
+      "priorityInfo": "TIM 5G & Kena Mobile",
+      "description": "Historischer italienischer Netzbetreiber"
+    },
+    {
+      "id": "windtre",
+      "name": "WindTre 5G",
+      "shortName": "WindTre",
+      "color": "#FF6900",
+      "qualityScore": 93,
+      "priorityInfo": "WindTre & Very Mobile 5G",
+      "description": "Breiteste 5G-Abdeckung in Italien"
+    },
+    {
+      "id": "iliad_it",
+      "name": "Iliad 5G (+WindTre)",
+      "shortName": "Iliad IT",
+      "color": "#CC0000",
+      "qualityScore": 91,
+      "priorityInfo": "Iliad Preisgarantie „Per Sempre“",
+      "description": "4. MNO mit lebenslanger Preisgarantie"
+    },
+    {
+      "id": "travel",
+      "name": "Reise-eSIM (Multi-Carrier 5G)",
+      "shortName": "Travel eSIM",
+      "color": "#06B6D4",
+      "qualityScore": 90,
+      "priorityInfo": "Tier-1 Local 5G Roaming",
+      "description": "Instant digital travel eSIMs for international trips"
+    }
+  ],
+  "liveFeeds": [
+    {
+      "name": "teltarif.de Mobilfunk",
+      "url": "https://www.teltarif.de/feed/news/20.rss2",
+      "siteUrl": "https://www.teltarif.de/"
+    }
+  ],
+  "providers": [
+    {
+      "id": "iliad_it",
+      "name": "Iliad Italia",
+      "corporateOwner": "Iliad Italia S.p.A.",
+      "providerType": "MNO (Disruptor)",
+      "networkId": "iliad_it",
+      "networkName": "Iliad 5G",
+      "officialUrl": "https://www.iliad.it/",
+      "checkUrl": "https://www.iliad.it/",
+      "legitimacyNote": "4. italienischer Netzbetreiber — Preisgarantie fürs Leben"
+    },
+    {
+      "id": "ho_mobile",
+      "name": "ho. Mobile",
+      "corporateOwner": "Vodafone Italia (Fastweb)",
+      "providerType": "Flanker Brand (Vodafone)",
+      "networkId": "vodafone_it",
+      "networkName": "Vodafone IT 5G",
+      "officialUrl": "https://www.ho-mobile.it/",
+      "checkUrl": "https://www.ho-mobile.it/",
+      "legitimacyNote": "Offizielle Budget-Marke im Vodafone-IT-Netz"
+    },
+    {
+      "id": "very_mobile",
+      "name": "Very Mobile",
+      "corporateOwner": "Wind Tre S.p.A.",
+      "providerType": "Flanker Brand (WindTre)",
+      "networkId": "windtre",
+      "networkName": "WindTre 5G",
+      "officialUrl": "https://verymobile.it/",
+      "checkUrl": "https://verymobile.it/",
+      "legitimacyNote": "Offizielle Discount-Marke von WindTre"
+    },
+    {
+      "id": "tim",
+      "name": "TIM",
+      "corporateOwner": "TIM S.p.A.",
+      "providerType": "MNO (Italy)",
+      "networkId": "tim",
+      "networkName": "TIM 5G",
+      "officialUrl": "https://www.tim.it/",
+      "checkUrl": "https://www.tim.it/",
+      "legitimacyNote": "Italiens größter Telekom-Konzern"
+    },
+    {
+      "id": "vodafone_it",
+      "name": "Vodafone Italia",
+      "corporateOwner": "Fastweb + Vodafone",
+      "providerType": "MNO (Italy)",
+      "networkId": "vodafone_it",
+      "networkName": "Vodafone IT 5G",
+      "officialUrl": "https://www.vodafone.it/",
+      "checkUrl": "https://www.vodafone.it/",
+      "legitimacyNote": "Italienischer Premium-Netzbetreiber"
+    },
+    {
+      "id": "windtre",
+      "name": "WindTre",
+      "corporateOwner": "Wind Tre S.p.A.",
+      "providerType": "MNO (Italy)",
+      "networkId": "windtre",
+      "networkName": "WindTre 5G",
+      "officialUrl": "https://www.windtre.it/",
+      "checkUrl": "https://www.windtre.it/",
+      "legitimacyNote": "Großer italienischer 5G-Netzbetreiber"
+    },
+    {
+      "id": "kena",
+      "name": "Kena Mobile",
+      "corporateOwner": "TIM S.p.A.",
+      "providerType": "Flanker Brand (TIM)",
+      "networkId": "tim",
+      "networkName": "TIM 5G",
+      "officialUrl": "https://www.kenamobile.it/",
+      "checkUrl": "https://www.kenamobile.it/",
+      "legitimacyNote": "Budget-Zweitmarke der TIM"
+    },
+    {
+      "id": "postemobile",
+      "name": "PosteMobile",
+      "corporateOwner": "PostePay S.p.A.",
+      "providerType": "MVNO (Vodafone IT)",
+      "networkId": "vodafone_it",
+      "networkName": "Vodafone IT 5G",
+      "officialUrl": "https://www.postemobile.it/",
+      "checkUrl": "https://www.postemobile.it/",
+      "legitimacyNote": "Italiens größter MVNO (Poste Italiane)"
+    },
+    {
+      "id": "coopvoce",
+      "name": "CoopVoce",
+      "corporateOwner": "Coop Italia",
+      "providerType": "MVNO (TIM/Vodafone)",
+      "networkId": "tim",
+      "networkName": "TIM 5G",
+      "officialUrl": "https://www.coopvoce.it/",
+      "checkUrl": "https://www.coopvoce.it/",
+      "legitimacyNote": "Zuverlässiger Supermarkt-MVNO ohne Preiserhöhungen"
+    },
+    {
+      "id": "ubigi",
+      "name": "Ubigi",
+      "corporateOwner": "Transatel (NTT Group)",
+      "providerType": "Travel eSIM (Tier-1)",
+      "networkId": "travel",
+      "networkName": "Tier-1 Roaming 5G",
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "checkUrl": "https://cellulardata.ubigi.com/",
+      "legitimacyNote": "Global NTT/Transatel Tier-1 eSIM carrier"
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "corporateOwner": "Airgsm Pte. Ltd.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.airalo.com/",
+      "checkUrl": "https://www.airalo.com/",
+      "legitimacyNote": "World's largest eSIM store covering 200+ destinations"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "corporateOwner": "Nord Security (NordVPN)",
+      "providerType": "Travel eSIM (Privacy)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://saily.com/",
+      "checkUrl": "https://saily.com/",
+      "legitimacyNote": "NordVPN-backed travel eSIM with ad-blocker & web protection"
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "corporateOwner": "Holafly Limited",
+      "providerType": "Travel eSIM (Unlimited)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://esim.holafly.com/",
+      "checkUrl": "https://esim.holafly.com/",
+      "legitimacyNote": "Unlimited daily travel eSIM specialist (200+ destinations)"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad eSIM",
+      "corporateOwner": "LotusFlare, Inc.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.getnomad.app/",
+      "checkUrl": "https://www.getnomad.app/",
+      "legitimacyNote": "LotusFlare travel eSIM with flexible data packs"
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "corporateOwner": "Circles.Life",
+      "providerType": "Travel eSIM (Perks)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.jetpacglobal.com/",
+      "checkUrl": "https://www.jetpacglobal.com/",
+      "legitimacyNote": "Circles.Life travel eSIM with SmartDelay airport lounge perks"
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "corporateOwner": "Roamless Inc.",
+      "providerType": "Travel eSIM (PAYG)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://roamless.com/",
+      "checkUrl": "https://roamless.com/",
+      "legitimacyNote": "Non-expiring PAYG global eSIM for 200+ countries"
+    }
+  ],
+  "plans": [
+    {
+      "id": "it-sim-iliad-180",
+      "providerId": "iliad_it",
+      "category": "sim_only",
+      "planName": "Iliad Giga 180 (5G · Per Sempre)",
+      "networkId": "iliad_it",
+      "networkPriority": "Iliad 5G",
+      "roamingInfo": "EU + 11 GB Roaming",
+      "monthlyPrice": 9.99,
+      "billingCycleLabel": "9,99 € / Monat",
+      "billingCycleDays": 30,
+      "dataGb": 180,
+      "dataLabel": "180 GB 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Keine Bindung",
+      "setupFee": 9.99,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.iliad.it/",
+      "highlights": [
+        "180 GB 5G für 9,99 € mit „Per Sempre“-Preisgarantie!",
+        "Keine versteckten Preiserhöhungen · eSIM verfügbar"
+      ],
+      "caveats": [
+        "9,99 € Aktivierung"
+      ]
+    },
+    {
+      "id": "it-sim-ho-150",
+      "providerId": "ho_mobile",
+      "category": "sim_only",
+      "planName": "ho. Mobile 150 GB (Vodafone IT 5G)",
+      "networkId": "vodafone_it",
+      "networkPriority": "Vodafone IT 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 6.99,
+      "billingCycleLabel": "6,99 € / Monat",
+      "billingCycleDays": 30,
+      "dataGb": 150,
+      "dataLabel": "150 GB 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 150,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 1,
+      "contractLabel": "Keine Bindung",
+      "setupFee": 2.99,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.ho-mobile.it/",
+      "highlights": [
+        "150 GB im Top-Vodafone-IT-Netz für 6,99 €!"
+      ],
+      "caveats": [
+        "Codice Fiscale erforderlich"
+      ]
+    },
+    {
+      "id": "it-phone-windtre-iphone17",
+      "providerId": "windtre",
+      "category": "sim_phone",
+      "planName": "WindTre Unlimited 5G + iPhone 17",
+      "networkId": "windtre",
+      "networkPriority": "WindTre 5G",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 44.99,
+      "billingCycleLabel": "44,99 € / Mon. (24M)",
+      "billingCycleDays": 30,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G",
+      "isUnlimited": true,
+      "maxSpeedMbps": 400,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 24,
+      "contractLabel": "24 Monate",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.windtre.it/",
+      "highlights": [
+        "iPhone 17 (256 GB) für 0 € Zuzahlung + Unlimited 5G"
+      ],
+      "caveats": [
+        "24M Bindung"
+      ],
+      "phoneModel": "Apple iPhone 17 (256 GB)",
+      "phoneBrand": "Apple",
+      "phoneRetailValue": 949.0,
+      "upfrontDevicePrice": 0.0,
+      "bundleTermMonths": 24,
+      "bundlePromoNote": "Effektiv 5,45 €/Mon. für Unlimited WindTre 5G!"
+    },
+    {
+      "id": "it-prep-very-150",
+      "providerId": "very_mobile",
+      "category": "prepaid",
+      "planName": "Very Mobile 150 GB 5G Ricaricabile",
+      "networkId": "windtre",
+      "networkPriority": "WindTre 5G Prepaid",
+      "roamingInfo": "EU-Roaming inkl.",
+      "monthlyPrice": 5.99,
+      "billingCycleLabel": "5,99 € / Monat",
+      "billingCycleDays": 30,
+      "dataGb": 150,
+      "dataLabel": "150 GB 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 150,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Prepaid (Ricaricabile)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://verymobile.it/",
+      "highlights": [
+        "150 GB 5G Prepaid für nur 5,99 €/Monat! · 0 € Aktivierung"
+      ],
+      "caveats": [
+        "Codice Fiscale nötig"
+      ]
+    },
+    {
+      "id": "it-tr-ubigi",
+      "providerId": "ubigi",
+      "category": "travel_esim",
+      "planName": "Ubigi USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Tier-1 NTT 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 14.72,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "highlights": [
+        "Top price/GB ratio on Tier-1 5G networks",
+        "Reusable eSIM profile · unlimited hotspot"
+      ],
+      "caveats": [
+        "Data-only eSIM (use VoIP/WhatsApp for calls)"
+      ]
+    },
+    {
+      "id": "it-tr-roamless",
+      "providerId": "roamless",
+      "category": "travel_esim",
+      "planName": "Roamless USA / Global 10 GB PAYG",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "200+ Countries · Never Expires",
+      "travelDestination": "200+ Countries",
+      "monthlyPrice": 17.94,
+      "billingCycleLabel": "PAYG · Never Expires",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB PAYG (No Expiry)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (PAYG)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://roamless.com/",
+      "highlights": [
+        "Balance never expires across trips",
+        "Single global eSIM for 200+ countries"
+      ],
+      "caveats": [
+        "Pay-per-GB credit model"
+      ]
+    },
+    {
+      "id": "it-tr-saily",
+      "providerId": "saily",
+      "category": "travel_esim",
+      "planName": "Saily USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G + Nord",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 22.99,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G + Adblocker",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://saily.com/",
+      "highlights": [
+        "Built-in Nord Security adblocker saves ~20% data"
+      ],
+      "caveats": [
+        "Data-only eSIM"
+      ]
+    },
+    {
+      "id": "it-tr-airalo",
+      "providerId": "airalo",
+      "category": "travel_esim",
+      "planName": "Airalo USA / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 25.76,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.airalo.com/",
+      "highlights": [
+        "200+ destinations · Airmoney loyalty cashback"
+      ],
+      "caveats": [
+        "Higher price/GB than Ubigi"
+      ]
+    },
+    {
+      "id": "it-tr-holafly",
+      "providerId": "holafly",
+      "category": "travel_esim",
+      "planName": "Holafly USA / Global Unlimited (15d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G Unlimited",
+      "roamingInfo": "USA / Global",
+      "travelDestination": "USA / Global",
+      "monthlyPrice": 45.99,
+      "billingCycleLabel": "One-time · 15 Days Unlimited",
+      "billingCycleDays": 15,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G (15 Days)",
+      "isUnlimited": true,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (15d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://esim.holafly.com/",
+      "highlights": [
+        "Unlimited travel data without counting GBs"
+      ],
+      "caveats": [
+        "Hotspot limited to 1 GB/day"
+      ]
+    }
+  ]
+}

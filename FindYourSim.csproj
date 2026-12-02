@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+
+    <!-- Hard-baked Application Identity, Copyright & Publisher -->
+    <AssemblyName>FindYourSim</AssemblyName>
+    <RootNamespace>FindYourSim</RootNamespace>
+    <Product>FindYourSim</Product>
+    <AssemblyTitle>FindYourSim</AssemblyTitle>
+    <Company>OfficialMelock</Company>
+    <Authors>OfficialMelock</Authors>
+    <Copyright>© 2026 OfficialMelock. All Rights Reserved.</Copyright>
+    <Description>FindYourSim v3.0 GLOBAL — Deep-Search SIM, eSIM &amp; Mobile Plan Intelligence (20 Countries + Global 200+ eSIM) | Publisher: OfficialMelock</Description>
+    <NeutralLanguage>de-DE</NeutralLanguage>
+    <Version>3.0.0</Version>
+    <AssemblyVersion>3.0.0.0</AssemblyVersion>
+    <FileVersion>3.0.0.0</FileVersion>
+    <InformationalVersion>3.0.0</InformationalVersion>
+
+    <ApplicationIcon>Assets\FindYourSim.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Strip local machine paths from compiled binaries for clean GitHub Releases -->
+    <Deterministic>true</Deterministic>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3179.45" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\FindYourSim.ico" />
+    <EmbeddedResource Include="Assets\FindYourSim_128.png" />
+    <EmbeddedResource Include="WebUI\index.html" />
+    <EmbeddedResource Include="WebUI\styles.css" />
+    <EmbeddedResource Include="WebUI\app.js" />
+    <EmbeddedResource Include="Data\regions_*.json" />
+  </ItemGroup>
+
+</Project>

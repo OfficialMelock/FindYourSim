@@ -1,0 +1,496 @@
+{
+  "code": "TR",
+  "name": "Türkei",
+  "nativeName": "Türkiye (TR)",
+  "continent": "Europa",
+  "currencySymbol": "₺",
+  "currencyCode": "TRY",
+  "regulator": "BTK (Türkiye)",
+  "coverageMapName": "BTK / Turkcell Coverage Map (TR)",
+  "coverageMapUrl": "https://www.btk.gov.tr/",
+  "coverageNote": "Achtung für Reisende: Ausländische Smartphones werden in der Türkei nach 120 Tagen gesperrt (hohe IMEI-Steuer). Für Urlauber sind Reise-eSIMs (Ubigi/Airalo/Saily) fast immer drastisch günstiger als lokale Touristen-SIMs!",
+  "travelTargetLabel": "Travel eSIM (Türkei / EU / USA)",
+  "lastCatalogAudit": "2026-12-01",
+  "networks": [
+    {
+      "id": "turkcell",
+      "name": "Turkcell",
+      "shortName": "Turkcell",
+      "color": "#FFC900",
+      "qualityScore": 96,
+      "priorityInfo": "Turkcell (#1 Abdeckung TR)",
+      "description": "Stärkstes türkisches Netz landesweit"
+    },
+    {
+      "id": "vodafone_tr",
+      "name": "Vodafone TR",
+      "shortName": "Vodafone TR",
+      "color": "#E60000",
+      "qualityScore": 92,
+      "priorityInfo": "Vodafone Türkiye",
+      "description": "Starkes Netz in Städten & Urlaubsregionen"
+    },
+    {
+      "id": "turktelekom",
+      "name": "Türk Telekom",
+      "shortName": "Türk Telekom",
+      "color": "#005AAB",
+      "qualityScore": 90,
+      "priorityInfo": "Türk Telekom & BİMcell",
+      "description": "Preiswerter Netzbetreiber (Host für BİMcell)"
+    },
+    {
+      "id": "travel",
+      "name": "Reise-eSIM (Multi-Carrier 5G)",
+      "shortName": "Travel eSIM",
+      "color": "#06B6D4",
+      "qualityScore": 90,
+      "priorityInfo": "Tier-1 Local 5G Roaming",
+      "description": "Instant digital travel eSIMs for international trips"
+    }
+  ],
+  "liveFeeds": [
+    {
+      "name": "teltarif.de Mobilfunk",
+      "url": "https://www.teltarif.de/feed/news/20.rss2",
+      "siteUrl": "https://www.teltarif.de/"
+    }
+  ],
+  "providers": [
+    {
+      "id": "turkcell",
+      "name": "Turkcell",
+      "corporateOwner": "Turkcell İletişim Hizmetleri A.Ş.",
+      "providerType": "MNO (TR #1)",
+      "networkId": "turkcell",
+      "networkName": "Turkcell",
+      "officialUrl": "https://www.turkcell.com.tr/",
+      "checkUrl": "https://www.turkcell.com.tr/",
+      "legitimacyNote": "Türkeis führender Netzbetreiber"
+    },
+    {
+      "id": "vodafone_tr",
+      "name": "Vodafone TR",
+      "corporateOwner": "Vodafone Telekomünikasyon A.Ş.",
+      "providerType": "MNO (TR)",
+      "networkId": "vodafone_tr",
+      "networkName": "Vodafone TR",
+      "officialUrl": "https://www.vodafone.com.tr/",
+      "checkUrl": "https://www.vodafone.com.tr/",
+      "legitimacyNote": "2. großer türkischer Netzbetreiber"
+    },
+    {
+      "id": "turktelekom",
+      "name": "Türk Telekom",
+      "corporateOwner": "TT Mobil İletişim Hizmetleri A.Ş.",
+      "providerType": "MNO (TR)",
+      "networkId": "turktelekom",
+      "networkName": "Türk Telekom",
+      "officialUrl": "https://www.turktelekom.com.tr/",
+      "checkUrl": "https://www.turktelekom.com.tr/",
+      "legitimacyNote": "3. türkischer Netzbetreiber"
+    },
+    {
+      "id": "bimcell",
+      "name": "BİMcell",
+      "corporateOwner": "BİM / Türk Telekom",
+      "providerType": "MVNO (Türk Telekom)",
+      "networkId": "turktelekom",
+      "networkName": "Türk Telekom",
+      "officialUrl": "https://www.bimcell.com.tr/",
+      "checkUrl": "https://www.bimcell.com.tr/",
+      "legitimacyNote": "Beliebter Supermarkt-MVNO für lokale Kunden"
+    },
+    {
+      "id": "pttcell",
+      "name": "Pttcell",
+      "corporateOwner": "PTT / Türk Telekom",
+      "providerType": "MVNO (Türk Telekom)",
+      "networkId": "turktelekom",
+      "networkName": "Türk Telekom",
+      "officialUrl": "https://www.pttcell.com.tr/",
+      "checkUrl": "https://www.pttcell.com.tr/",
+      "legitimacyNote": "Staatlicher Post-MVNO im Türk-Telekom-Netz"
+    },
+    {
+      "id": "ubigi",
+      "name": "Ubigi",
+      "corporateOwner": "Transatel (NTT Group)",
+      "providerType": "Travel eSIM (Tier-1)",
+      "networkId": "travel",
+      "networkName": "Tier-1 Roaming 5G",
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "checkUrl": "https://cellulardata.ubigi.com/",
+      "legitimacyNote": "Global NTT/Transatel Tier-1 eSIM carrier"
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "corporateOwner": "Airgsm Pte. Ltd.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.airalo.com/",
+      "checkUrl": "https://www.airalo.com/",
+      "legitimacyNote": "World's largest eSIM store covering 200+ destinations"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "corporateOwner": "Nord Security (NordVPN)",
+      "providerType": "Travel eSIM (Privacy)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://saily.com/",
+      "checkUrl": "https://saily.com/",
+      "legitimacyNote": "NordVPN-backed travel eSIM with ad-blocker & web protection"
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "corporateOwner": "Holafly Limited",
+      "providerType": "Travel eSIM (Unlimited)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://esim.holafly.com/",
+      "checkUrl": "https://esim.holafly.com/",
+      "legitimacyNote": "Unlimited daily travel eSIM specialist (200+ destinations)"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad eSIM",
+      "corporateOwner": "LotusFlare, Inc.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.getnomad.app/",
+      "checkUrl": "https://www.getnomad.app/",
+      "legitimacyNote": "LotusFlare travel eSIM with flexible data packs"
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "corporateOwner": "Circles.Life",
+      "providerType": "Travel eSIM (Perks)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.jetpacglobal.com/",
+      "checkUrl": "https://www.jetpacglobal.com/",
+      "legitimacyNote": "Circles.Life travel eSIM with SmartDelay airport lounge perks"
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "corporateOwner": "Roamless Inc.",
+      "providerType": "Travel eSIM (PAYG)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://roamless.com/",
+      "checkUrl": "https://roamless.com/",
+      "legitimacyNote": "Non-expiring PAYG global eSIM for 200+ countries"
+    }
+  ],
+  "plans": [
+    {
+      "id": "tr-sim-turktelekom-30",
+      "providerId": "turktelekom",
+      "category": "sim_only",
+      "planName": "Türk Telekom Prime 30 GB (Faturalı)",
+      "networkId": "turktelekom",
+      "networkPriority": "Türk Telekom",
+      "roamingInfo": "TR Inland",
+      "monthlyPrice": 390.0,
+      "billingCycleLabel": "390 ₺ / Ay (~10 €)",
+      "billingCycleDays": 30,
+      "dataGb": 30,
+      "dataLabel": "30 GB + 1000 Dk",
+      "isUnlimited": false,
+      "maxSpeedMbps": 150,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 12,
+      "contractLabel": "12 Monate (Taahhüt)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://bireysel.turktelekom.com.tr/",
+      "highlights": [
+        "Sehr günstiger lokaler Vertrag für Einwohner mit TC-ID"
+      ],
+      "caveats": [
+        "Nur für Einwohner mit türkischer ID & registrierter IMEI"
+      ]
+    },
+    {
+      "id": "tr-sim-turkcell-30",
+      "providerId": "turkcell",
+      "category": "sim_only",
+      "planName": "Turkcell Süper 30 GB (Faturalı)",
+      "networkId": "turkcell",
+      "networkPriority": "Turkcell #1 Netz",
+      "roamingInfo": "TR Inland",
+      "monthlyPrice": 490.0,
+      "billingCycleLabel": "490 ₺ / Ay (~13 €)",
+      "billingCycleDays": 30,
+      "dataGb": 30,
+      "dataLabel": "30 GB + 1000 Dk",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 12,
+      "contractLabel": "12 Monate",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.turkcell.com.tr/",
+      "highlights": [
+        "Bestes Netz in der gesamten Türkei"
+      ],
+      "caveats": [
+        "Benötigt TC-ID"
+      ]
+    },
+    {
+      "id": "tr-phone-turkcell-s25",
+      "providerId": "turkcell",
+      "category": "sim_phone",
+      "planName": "Turkcell 30 GB + Samsung Galaxy S25",
+      "networkId": "turkcell",
+      "networkPriority": "Turkcell",
+      "roamingInfo": "TR Inland",
+      "monthlyPrice": 3950.0,
+      "billingCycleLabel": "3.950 ₺ / Ay (12M)",
+      "billingCycleDays": 30,
+      "dataGb": 30,
+      "dataLabel": "30 GB Turkcell",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": true,
+      "contractMonths": 12,
+      "contractLabel": "12 Monate",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.turkcell.com.tr/",
+      "highlights": [
+        "Lokales IMEI-registriertes Galaxy S25 über Turkcell Pasaj"
+      ],
+      "caveats": [
+        "Hohe türkische Smartphone-Steuern"
+      ],
+      "phoneModel": "Samsung Galaxy S25 (128 GB)",
+      "phoneBrand": "Samsung",
+      "phoneRetailValue": 42000.0,
+      "upfrontDevicePrice": 0.0,
+      "bundleTermMonths": 12,
+      "bundlePromoNote": "Effektiv 450 ₺/Mon. (~12 €) nach lokalem Gerätepreis"
+    },
+    {
+      "id": "tr-prep-bimcell-20",
+      "providerId": "bimcell",
+      "category": "prepaid",
+      "planName": "BİMcell Dost 20 GB (Faturasız Prepaid)",
+      "networkId": "turktelekom",
+      "networkPriority": "Türk Telekom Prepaid",
+      "roamingInfo": "TR Inland",
+      "monthlyPrice": 320.0,
+      "billingCycleLabel": "320 ₺ / 28 Tage (~8,50 €)",
+      "billingCycleDays": 30,
+      "dataGb": 20,
+      "dataLabel": "20 GB + 750 Dk",
+      "isUnlimited": false,
+      "maxSpeedMbps": 150,
+      "has5G": false,
+      "hasPhysicalSim": true,
+      "hasESim": false,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Prepaid (Faturasız)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.bimcell.com.tr/",
+      "highlights": [
+        "Günstigstes lokales Prepaid in jeder BİM-Filiale!"
+      ],
+      "caveats": [
+        "Für Touristen oft schwerer zu aktivieren als Reise-eSIM"
+      ]
+    },
+    {
+      "id": "tr-tr-ubigi",
+      "providerId": "ubigi",
+      "category": "travel_esim",
+      "planName": "Ubigi Türkiye / EU / USA 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Tier-1 NTT 5G",
+      "roamingInfo": "Türkiye / EU / USA",
+      "travelDestination": "Türkiye / EU / USA",
+      "monthlyPrice": 560.0,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "highlights": [
+        "Top price/GB ratio on Tier-1 5G networks",
+        "Reusable eSIM profile · unlimited hotspot"
+      ],
+      "caveats": [
+        "Data-only eSIM (use VoIP/WhatsApp for calls)"
+      ]
+    },
+    {
+      "id": "tr-tr-roamless",
+      "providerId": "roamless",
+      "category": "travel_esim",
+      "planName": "Roamless Türkiye / EU / USA 10 GB PAYG",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "200+ Countries · Never Expires",
+      "travelDestination": "200+ Countries",
+      "monthlyPrice": 682.5,
+      "billingCycleLabel": "PAYG · Never Expires",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB PAYG (No Expiry)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (PAYG)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://roamless.com/",
+      "highlights": [
+        "Balance never expires across trips",
+        "Single global eSIM for 200+ countries"
+      ],
+      "caveats": [
+        "Pay-per-GB credit model"
+      ]
+    },
+    {
+      "id": "tr-tr-saily",
+      "providerId": "saily",
+      "category": "travel_esim",
+      "planName": "Saily Türkiye / EU / USA 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G + Nord",
+      "roamingInfo": "Türkiye / EU / USA",
+      "travelDestination": "Türkiye / EU / USA",
+      "monthlyPrice": 874.65,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G + Adblocker",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://saily.com/",
+      "highlights": [
+        "Built-in Nord Security adblocker saves ~20% data"
+      ],
+      "caveats": [
+        "Data-only eSIM"
+      ]
+    },
+    {
+      "id": "tr-tr-airalo",
+      "providerId": "airalo",
+      "category": "travel_esim",
+      "planName": "Airalo Türkiye / EU / USA 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "Türkiye / EU / USA",
+      "travelDestination": "Türkiye / EU / USA",
+      "monthlyPrice": 980.0,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.airalo.com/",
+      "highlights": [
+        "200+ destinations · Airmoney loyalty cashback"
+      ],
+      "caveats": [
+        "Higher price/GB than Ubigi"
+      ]
+    },
+    {
+      "id": "tr-tr-holafly",
+      "providerId": "holafly",
+      "category": "travel_esim",
+      "planName": "Holafly Türkiye / EU / USA Unlimited (15d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G Unlimited",
+      "roamingInfo": "Türkiye / EU / USA",
+      "travelDestination": "Türkiye / EU / USA",
+      "monthlyPrice": 1749.65,
+      "billingCycleLabel": "One-time · 15 Days Unlimited",
+      "billingCycleDays": 15,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G (15 Days)",
+      "isUnlimited": true,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (15d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://esim.holafly.com/",
+      "highlights": [
+        "Unlimited travel data without counting GBs"
+      ],
+      "caveats": [
+        "Hotspot limited to 1 GB/day"
+      ]
+    }
+  ]
+}

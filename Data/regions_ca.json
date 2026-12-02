@@ -1,0 +1,530 @@
+{
+  "code": "CA",
+  "name": "Kanada",
+  "nativeName": "Canada (CA)",
+  "continent": "Amerika",
+  "currencySymbol": "CA$",
+  "currencyCode": "CAD",
+  "regulator": "CRTC (Canada)",
+  "coverageMapName": "ISED National Broadband & Mobile Map (Canada)",
+  "coverageMapUrl": "https://ised-isde.canada.ca/",
+  "coverageNote": "Public Mobile (Telus), Freedom Mobile und Fizz haben Kanadas traditionell teure Preise halbiert: 50–75 GB 5G inkl. US/MX-Roaming ab CA$35–40!",
+  "travelTargetLabel": "Travel eSIM (Europe / Global)",
+  "lastCatalogAudit": "2026-12-01",
+  "networks": [
+    {
+      "id": "telus",
+      "name": "Telus / Bell 5G",
+      "shortName": "Telus/Bell",
+      "color": "#4B286D",
+      "qualityScore": 96,
+      "priorityInfo": "Shared Telus/Bell 5G (Public Mobile, Koodo)",
+      "description": "Größte landesweite Abdeckung in Kanada"
+    },
+    {
+      "id": "rogers",
+      "name": "Rogers 5G",
+      "shortName": "Rogers",
+      "color": "#DA291C",
+      "qualityScore": 95,
+      "priorityInfo": "Rogers 5G (Fido, Chatr)",
+      "description": "Sehr starkes 5G-Netz in ganz Kanada"
+    },
+    {
+      "id": "freedom_ca",
+      "name": "Freedom / Videotron 5G",
+      "shortName": "Freedom",
+      "color": "#F37021",
+      "qualityScore": 90,
+      "priorityInfo": "4. MNO (+Nationwide Roaming)",
+      "description": "Disruptor mit CA-US-MX Roaming (Host für Fizz)"
+    },
+    {
+      "id": "travel",
+      "name": "Reise-eSIM (Multi-Carrier 5G)",
+      "shortName": "Travel eSIM",
+      "color": "#06B6D4",
+      "qualityScore": 90,
+      "priorityInfo": "Tier-1 Local 5G Roaming",
+      "description": "Instant digital travel eSIMs for international trips"
+    }
+  ],
+  "liveFeeds": [
+    {
+      "name": "PhoneArena News",
+      "url": "https://www.phonearena.com/feed/news",
+      "siteUrl": "https://www.phonearena.com/"
+    }
+  ],
+  "providers": [
+    {
+      "id": "publicmobile",
+      "name": "Public Mobile",
+      "corporateOwner": "TELUS Corp.",
+      "providerType": "Flanker Brand (Telus)",
+      "networkId": "telus",
+      "networkName": "Telus 5G",
+      "officialUrl": "https://www.publicmobile.ca/",
+      "checkUrl": "https://www.publicmobile.ca/",
+      "legitimacyNote": "Telus-Digitalmarke mit 5G & CA-US-MX-Roaming"
+    },
+    {
+      "id": "freedom_ca",
+      "name": "Freedom Mobile",
+      "corporateOwner": "Quebecor / Videotron",
+      "providerType": "4th MNO (Canada)",
+      "networkId": "freedom_ca",
+      "networkName": "Freedom 5G",
+      "officialUrl": "https://www.freedommobile.ca/",
+      "checkUrl": "https://www.freedommobile.ca/",
+      "legitimacyNote": "4. kanadischer Netzbetreiber · Price Freeze Promise"
+    },
+    {
+      "id": "fizz",
+      "name": "Fizz Mobile",
+      "corporateOwner": "Quebecor / Videotron",
+      "providerType": "Digital Flanker (Freedom)",
+      "networkId": "freedom_ca",
+      "networkName": "Freedom 5G",
+      "officialUrl": "https://fizz.ca/",
+      "checkUrl": "https://fizz.ca/",
+      "legitimacyNote": "App-Marke mit automatischem Data Rollover"
+    },
+    {
+      "id": "rogers",
+      "name": "Rogers",
+      "corporateOwner": "Rogers Communications",
+      "providerType": "MNO (Canada)",
+      "networkId": "rogers",
+      "networkName": "Rogers 5G",
+      "officialUrl": "https://www.rogers.com/",
+      "checkUrl": "https://www.rogers.com/",
+      "legitimacyNote": "Kanadas größter Mobilfunk-Netzbetreiber"
+    },
+    {
+      "id": "bell_ca",
+      "name": "Bell Mobility",
+      "corporateOwner": "BCE Inc.",
+      "providerType": "MNO (Canada)",
+      "networkId": "telus",
+      "networkName": "Bell 5G",
+      "officialUrl": "https://www.bell.ca/",
+      "checkUrl": "https://www.bell.ca/",
+      "legitimacyNote": "Kanadischer Tier-1 Netzbetreiber"
+    },
+    {
+      "id": "telus",
+      "name": "TELUS",
+      "corporateOwner": "TELUS Corporation",
+      "providerType": "MNO (Canada)",
+      "networkId": "telus",
+      "networkName": "Telus 5G",
+      "officialUrl": "https://www.telus.com/",
+      "checkUrl": "https://www.telus.com/",
+      "legitimacyNote": "Kanadischer Tier-1 Netzbetreiber"
+    },
+    {
+      "id": "koodo",
+      "name": "Koodo Mobile",
+      "corporateOwner": "TELUS Corp.",
+      "providerType": "Flanker Brand (Telus)",
+      "networkId": "telus",
+      "networkName": "Telus 5G",
+      "officialUrl": "https://www.koodomobile.com/",
+      "checkUrl": "https://www.koodomobile.com/",
+      "legitimacyNote": "Telus Mittelklasse-Zweitmarke"
+    },
+    {
+      "id": "fido",
+      "name": "Fido",
+      "corporateOwner": "Rogers Communications",
+      "providerType": "Flanker Brand (Rogers)",
+      "networkId": "rogers",
+      "networkName": "Rogers 5G",
+      "officialUrl": "https://www.fido.ca/",
+      "checkUrl": "https://www.fido.ca/",
+      "legitimacyNote": "Rogers Zweitmarke"
+    },
+    {
+      "id": "ubigi",
+      "name": "Ubigi",
+      "corporateOwner": "Transatel (NTT Group)",
+      "providerType": "Travel eSIM (Tier-1)",
+      "networkId": "travel",
+      "networkName": "Tier-1 Roaming 5G",
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "checkUrl": "https://cellulardata.ubigi.com/",
+      "legitimacyNote": "Global NTT/Transatel Tier-1 eSIM carrier"
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "corporateOwner": "Airgsm Pte. Ltd.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.airalo.com/",
+      "checkUrl": "https://www.airalo.com/",
+      "legitimacyNote": "World's largest eSIM store covering 200+ destinations"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "corporateOwner": "Nord Security (NordVPN)",
+      "providerType": "Travel eSIM (Privacy)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://saily.com/",
+      "checkUrl": "https://saily.com/",
+      "legitimacyNote": "NordVPN-backed travel eSIM with ad-blocker & web protection"
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "corporateOwner": "Holafly Limited",
+      "providerType": "Travel eSIM (Unlimited)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://esim.holafly.com/",
+      "checkUrl": "https://esim.holafly.com/",
+      "legitimacyNote": "Unlimited daily travel eSIM specialist (200+ destinations)"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad eSIM",
+      "corporateOwner": "LotusFlare, Inc.",
+      "providerType": "Travel eSIM (Global)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.getnomad.app/",
+      "checkUrl": "https://www.getnomad.app/",
+      "legitimacyNote": "LotusFlare travel eSIM with flexible data packs"
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "corporateOwner": "Circles.Life",
+      "providerType": "Travel eSIM (Perks)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://www.jetpacglobal.com/",
+      "checkUrl": "https://www.jetpacglobal.com/",
+      "legitimacyNote": "Circles.Life travel eSIM with SmartDelay airport lounge perks"
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "corporateOwner": "Roamless Inc.",
+      "providerType": "Travel eSIM (PAYG)",
+      "networkId": "travel",
+      "networkName": "Multi-Carrier 5G",
+      "officialUrl": "https://roamless.com/",
+      "checkUrl": "https://roamless.com/",
+      "legitimacyNote": "Non-expiring PAYG global eSIM for 200+ countries"
+    }
+  ],
+  "plans": [
+    {
+      "id": "ca-sim-public-75",
+      "providerId": "publicmobile",
+      "category": "sim_only",
+      "planName": "Public Mobile 75 GB 5G (CA-US-MX)",
+      "networkId": "telus",
+      "networkPriority": "Telus 5G",
+      "roamingInfo": "Kanada + USA + Mexiko inkl.!",
+      "monthlyPrice": 40.0,
+      "billingCycleLabel": "CA$40/mo (exkl. Tax)",
+      "billingCycleDays": 30,
+      "dataGb": 75,
+      "dataLabel": "75 GB 5G (CA+US+MX)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": false,
+      "contractMonths": 1,
+      "contractLabel": "No Contract",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.publicmobile.ca/",
+      "highlights": [
+        "75 GB Telus 5G inkl. Kanada, USA & Mexiko Roaming!",
+        "Public Points Treuerabatt · eSIM sofort"
+      ],
+      "caveats": [
+        "zzgl. Provinzsteuer (GST/HST)"
+      ]
+    },
+    {
+      "id": "ca-sim-freedom-70",
+      "providerId": "freedom_ca",
+      "category": "sim_only",
+      "planName": "Freedom Mobile 70 GB 5G (CA-US-MX + Roam Beyond)",
+      "networkId": "freedom_ca",
+      "networkPriority": "Freedom 5G + Nationwide",
+      "roamingInfo": "CA + US + MX + Global",
+      "monthlyPrice": 40.0,
+      "billingCycleLabel": "CA$40/mo (Price Freeze)",
+      "billingCycleDays": 30,
+      "dataGb": 70,
+      "dataLabel": "70 GB 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": false,
+      "contractMonths": 1,
+      "contractLabel": "No Contract",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.freedommobile.ca/",
+      "highlights": [
+        "Price Freeze Promise — kein automatischer Preisanstieg!"
+      ],
+      "caveats": [
+        "zzgl. Tax"
+      ]
+    },
+    {
+      "id": "ca-phone-rogers-iphone17",
+      "providerId": "rogers",
+      "category": "sim_phone",
+      "planName": "Rogers 5G Infinite 100 GB + iPhone 17",
+      "networkId": "rogers",
+      "networkPriority": "Rogers 5G",
+      "roamingInfo": "Canada + US Option",
+      "monthlyPrice": 85.0,
+      "billingCycleLabel": "CA$85/mo (24M Financing)",
+      "billingCycleDays": 30,
+      "dataGb": 100,
+      "dataLabel": "100 GB Rogers 5G",
+      "isUnlimited": false,
+      "maxSpeedMbps": 500,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": false,
+      "contractMonths": 24,
+      "contractLabel": "24 Months",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.rogers.com/",
+      "highlights": [
+        "iPhone 17 für CA$0 Down auf Rogers 5G"
+      ],
+      "caveats": [
+        "24M Finanzierung · zzgl. Tax"
+      ],
+      "phoneModel": "Apple iPhone 17 (256 GB)",
+      "phoneBrand": "Apple",
+      "phoneRetailValue": 1129.0,
+      "upfrontDevicePrice": 0.0,
+      "bundleTermMonths": 24,
+      "bundlePromoNote": "Effektiv CA$37.96/Mon. für 100 GB Rogers 5G!"
+    },
+    {
+      "id": "ca-prep-fizz-35",
+      "providerId": "fizz",
+      "category": "prepaid",
+      "planName": "Fizz 35 GB Prepaid (Data Rollover!)",
+      "networkId": "freedom_ca",
+      "networkPriority": "Freedom/Videotron 5G",
+      "roamingInfo": "Canada / US optional",
+      "monthlyPrice": 35.0,
+      "billingCycleLabel": "CA$35/mo (Prepaid)",
+      "billingCycleDays": 30,
+      "dataGb": 35,
+      "dataLabel": "35 GB (+2M Data Rollover)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 200,
+      "has5G": true,
+      "hasPhysicalSim": true,
+      "hasESim": true,
+      "hasAllnetFlat": true,
+      "taxesIncluded": false,
+      "contractMonths": 0,
+      "contractLabel": "Prepaid · No Contract",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://fizz.ca/",
+      "highlights": [
+        "Ungenutztes Datenvolumen rollt bis zu 2 Monate weiter!"
+      ],
+      "caveats": [
+        "Verfügbar in QC, ON, BC, AB, MB"
+      ]
+    },
+    {
+      "id": "ca-tr-ubigi",
+      "providerId": "ubigi",
+      "category": "travel_esim",
+      "planName": "Ubigi Europe / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Tier-1 NTT 5G",
+      "roamingInfo": "Europe / Global",
+      "travelDestination": "Europe / Global",
+      "monthlyPrice": 22.08,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://cellulardata.ubigi.com/",
+      "highlights": [
+        "Top price/GB ratio on Tier-1 5G networks",
+        "Reusable eSIM profile · unlimited hotspot"
+      ],
+      "caveats": [
+        "Data-only eSIM (use VoIP/WhatsApp for calls)"
+      ]
+    },
+    {
+      "id": "ca-tr-roamless",
+      "providerId": "roamless",
+      "category": "travel_esim",
+      "planName": "Roamless Europe / Global 10 GB PAYG",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "200+ Countries · Never Expires",
+      "travelDestination": "200+ Countries",
+      "monthlyPrice": 26.91,
+      "billingCycleLabel": "PAYG · Never Expires",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB PAYG (No Expiry)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 300,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (PAYG)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://roamless.com/",
+      "highlights": [
+        "Balance never expires across trips",
+        "Single global eSIM for 200+ countries"
+      ],
+      "caveats": [
+        "Pay-per-GB credit model"
+      ]
+    },
+    {
+      "id": "ca-tr-saily",
+      "providerId": "saily",
+      "category": "travel_esim",
+      "planName": "Saily Europe / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G + Nord",
+      "roamingInfo": "Europe / Global",
+      "travelDestination": "Europe / Global",
+      "monthlyPrice": 34.49,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G + Adblocker",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://saily.com/",
+      "highlights": [
+        "Built-in Nord Security adblocker saves ~20% data"
+      ],
+      "caveats": [
+        "Data-only eSIM"
+      ]
+    },
+    {
+      "id": "ca-tr-airalo",
+      "providerId": "airalo",
+      "category": "travel_esim",
+      "planName": "Airalo Europe / Global 10 GB (30d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G",
+      "roamingInfo": "Europe / Global",
+      "travelDestination": "Europe / Global",
+      "monthlyPrice": 38.64,
+      "billingCycleLabel": "One-time · 30 Days",
+      "billingCycleDays": 30,
+      "dataGb": 10,
+      "dataLabel": "10 GB 5G (30 Days)",
+      "isUnlimited": false,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (30d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://www.airalo.com/",
+      "highlights": [
+        "200+ destinations · Airmoney loyalty cashback"
+      ],
+      "caveats": [
+        "Higher price/GB than Ubigi"
+      ]
+    },
+    {
+      "id": "ca-tr-holafly",
+      "providerId": "holafly",
+      "category": "travel_esim",
+      "planName": "Holafly Europe / Global Unlimited (15d)",
+      "networkId": "travel",
+      "networkPriority": "Multi-Carrier 5G Unlimited",
+      "roamingInfo": "Europe / Global",
+      "travelDestination": "Europe / Global",
+      "monthlyPrice": 68.99,
+      "billingCycleLabel": "One-time · 15 Days Unlimited",
+      "billingCycleDays": 15,
+      "dataGb": -1,
+      "dataLabel": "Unlimited 5G (15 Days)",
+      "isUnlimited": true,
+      "maxSpeedMbps": 250,
+      "has5G": true,
+      "hasPhysicalSim": false,
+      "hasESim": true,
+      "hasAllnetFlat": false,
+      "taxesIncluded": true,
+      "contractMonths": 0,
+      "contractLabel": "Travel eSIM (15d)",
+      "setupFee": 0.0,
+      "cashbackBonus": 0.0,
+      "officialUrl": "https://esim.holafly.com/",
+      "highlights": [
+        "Unlimited travel data without counting GBs"
+      ],
+      "caveats": [
+        "Hotspot limited to 1 GB/day"
+      ]
+    }
+  ]
+}
